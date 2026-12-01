@@ -5,9 +5,9 @@
 <h3>用 Claude Fable 5.2 做出來、能直接打開玩的東西</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/線上作品-265-6b4eff)](#-遊戲)
+[![Works](https://img.shields.io/badge/線上作品-271-6b4eff)](#-遊戲)
 [![Demos](https://img.shields.io/badge/影片展示-160-ff7a59)](#-影片展示)
-[![Links checked](https://img.shields.io/badge/連結實測-2026--11--30-2ea44f)](#-投稿)
+[![Links checked](https://img.shields.io/badge/連結實測-2026--12--01-2ea44f)](#-投稿)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -16,11 +16,11 @@
 
 </div>
 
-265 個能直接打開的作品 + 160 個影片展示，都是用 Claude Fable 5.2 做的，連結 2026-11-30 實測過。每天更新，覺得有用就按個 ⭐。
+271 個能直接打開的作品 + 160 個影片展示，都是用 Claude Fable 5.2 做的，連結 2026-12-01 實測過。每天更新，覺得有用就按個 ⭐。
 
 ## 📑 目錄
 
-[⭐ 最受歡迎](#-最受歡迎) · [🆕 最新](#-最新) · [🎮 遊戲](#-遊戲) 126 · [🌍 3D 世界與場景](#-3d-世界與場景) 57 · [🧰 網頁與工具](#-網頁與工具) 61 · [🎬 動畫與短片](#-動畫與短片) 21 · [📺 影片展示](#-影片展示) 160 · [🤝 投稿](#-投稿)
+[⭐ 最受歡迎](#-最受歡迎) · [🆕 最新](#-最新) · [🎮 遊戲](#-遊戲) 128 · [🌍 3D 世界與場景](#-3d-世界與場景) 58 · [🧰 網頁與工具](#-網頁與工具) 64 · [🎬 動畫與短片](#-動畫與短片) 21 · [📺 影片展示](#-影片展示) 160 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受歡迎
 
@@ -80,22 +80,22 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://xikhar.github.io/emberwick-demo/"><img src="assets/gifs/440.gif" width="100%" alt="Emberwick — 像素風銀河惡魔城"></a><br>
+<b><a href="https://xikhar.github.io/emberwick-demo/">Emberwick — 像素風銀河惡魔城</a></b><br>
+<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 2.7k · <a href="https://x.com/xikhar/status/2127443467651747840">▶ 影片</a></sub><br>
+<sub>用 Fable 5.2 和 fal MCP 一天做出的像素銀河惡魔城試玩版。在瀏覽器裡執行，沒有遊戲引擎、沒有函式庫、沒有精靈圖：一切都是程序化生成，用 WebGL2 即時渲染成像素。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://everest.pplx.app"><img src="assets/gifs/424.gif" width="100%" alt="8848 — 聖母峰上的生存遊戲"></a><br>
 <b><a href="https://everest.pplx.app">8848 — 聖母峰上的生存遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 2.0k · <a href="https://x.com/AravSrinivas/status/2126731322123227495">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 2.1k · <a href="https://x.com/AravSrinivas/status/2126731322123227495">▶ 影片</a></sub><br>
 <sub>以聖母峰為舞台的瀏覽器生存遊戲，由 Perplexity 的多 Agent 模式打造，Fable 5.2 擔任總指揮，Gemini Neon 擔任子 Agent。總花費約 $1,160。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="http://exponential.scottsun.io"><img src="assets/gifs/422.gif" width="100%" alt="Exponential — 瀏覽器裡的第一人稱飛船"></a><br>
-<b><a href="http://exponential.scottsun.io">Exponential — 瀏覽器裡的第一人稱飛船</a></b><br>
-<sub>🆕 · <a href="https://x.com/scottstts">@scottstts</a> · ♥ 794 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 影片</a></sub><br>
-<sub>由 Fable 5.2 打下基礎、再用 neon 持續打磨的第一人稱 3D 飛船體驗。以 WebGPU、物理光照和空間音效打造，讓你從內到外探索一艘完整的擬真飛船。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/Ri6CzrAWoVdyGTTrpwMW44"><img src="assets/gifs/434.gif" width="100%" alt="Momotaro — 不用影片生成的動畫風短片"></a><br>
-<b><a href="https://claude.ai/artifact/Ri6CzrAWoVdyGTTrpwMW44">Momotaro — 不用影片生成的動畫風短片</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 322 · <a href="https://x.com/nakazakifam/status/2126487354131275887">▶ 影片</a></sub><br>
-<sub>用多個場景講述桃太郎故事的動畫風短片，完全沒用影片生成 AI。背景以 3D 搭建，賽璐璐圖層擺在空間中，火焰、蒸氣和光都用程式碼繪製。使用 Claude Code（Opus 5.5 / Fable 5.2）和 three.js 製作。</sub>
+<a href="https://aphelion.pplx.app"><img src="assets/gifs/439.gif" width="100%" alt="Aphelion Station — 受 Quake 3 啟發的競技場射擊遊戲"></a><br>
+<b><a href="https://aphelion.pplx.app">Aphelion Station — 受 Quake 3 啟發的競技場射擊遊戲</a></b><br>
+<sub>🆕 · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 488 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ 影片</a></sub><br>
+<sub>瀏覽器競技場射擊：在太空站裡一路打倒武裝守衛，殺到露天甲板，有四種能量武器。電漿彈、軌道砲光束、火箭尾跡、電弧閃電和發光的焦痕全是即時著色器。在 Perplexity 的多 Agent 模式下製作，Fable 5.2 擔任總指揮、Gemini Neon 擔任子 Agent，花費約 $1240。</sub>
 </td>
 </tr>
 </table>
@@ -164,18 +164,24 @@
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=tennis&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://xikhar.github.io/emberwick-demo/"><img src="assets/gifs/440.gif" width="100%" alt="Emberwick — 像素風銀河惡魔城"></a><br>
+<b><a href="https://xikhar.github.io/emberwick-demo/">Emberwick — 像素風銀河惡魔城</a></b><br>
+<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 2.7k · <a href="https://x.com/xikhar/status/2127443467651747840">▶ 影片</a></sub><br>
+<sub>用 Fable 5.2 和 fal MCP 一天做出的像素銀河惡魔城試玩版。在瀏覽器裡執行，沒有遊戲引擎、沒有函式庫、沒有精靈圖：一切都是程序化生成，用 WebGL2 即時渲染成像素。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://kevintngo.github.io/procedural-rpg/"><img src="assets/gifs/401.gif" width="100%" alt="Brushwild — 程序化開放世界 RPG"></a><br>
 <b><a href="https://kevintngo.github.io/procedural-rpg/">Brushwild — 程序化開放世界 RPG</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.7k · <a href="https://x.com/kevin_t_ngo/status/2125321244686029289">▶ 影片</a></sub><br>
 <sub>程序化生成的開放世界動作 RPG，整個遊戲只有一個約 300kB 的 HTML 檔。每個像素都由著色器畫成鋼筆加色鉛筆的風格。三種職業、技能樹、戰利品、城鎮和地城，電腦和手機都能玩。</sub><br>
 <sub><a href="https://github.com/kevintngo/procedural-rpg">原始碼</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/cinderwatch/"><img src="assets/gifs/398.gif" width="100%" alt="Cinderwatch — 單一 HTML 檔的塔防遊戲"></a><br>
 <b><a href="https://kevintngo.github.io/cinderwatch/">Cinderwatch — 單一 HTML 檔的塔防遊戲</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.4k · <a href="https://x.com/kevin_t_ngo/status/2125119969109418333">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.5k · <a href="https://x.com/kevin_t_ngo/status/2125119969109418333">▶ 影片</a></sub><br>
 <sub>整個遊戲只有一個 HTML 檔的 3D 等角視角塔防，內建 AI 指揮官可以幫你自動防守。已開源，瀏覽器打開就能玩。</sub><br>
 <sub><a href="https://github.com/kevintngo/cinderwatch">原始碼</a></sub>
 </td>
@@ -186,14 +192,14 @@
 <sub>把整個地球做成可破壞的遊戲世界，天氣與真實地球即時同步。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=mirror-earth&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://everest.pplx.app"><img src="assets/gifs/424.gif" width="100%" alt="8848 — 聖母峰上的生存遊戲"></a><br>
 <b><a href="https://everest.pplx.app">8848 — 聖母峰上的生存遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 2.0k · <a href="https://x.com/AravSrinivas/status/2126731322123227495">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 2.1k · <a href="https://x.com/AravSrinivas/status/2126731322123227495">▶ 影片</a></sub><br>
 <sub>以聖母峰為舞台的瀏覽器生存遊戲，由 Perplexity 的多 Agent 模式打造，Fable 5.2 擔任總指揮，Gemini Neon 擔任子 Agent。總花費約 $1,160。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://portals-endless-worlds.netlify.app/"><img src="assets/gifs/006.gif" width="100%" alt="Portals: Endless Worlds"></a><br>
 <b><a href="https://portals-endless-worlds.netlify.app/">Portals: Endless Worlds</a></b><br>
@@ -209,14 +215,14 @@
 <sub>整款遊戲——動畫、模型、一切——都由 Fable 生成。看看敵人死亡時的效果。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=lanternfall&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8"><img src="assets/gifs/288.gif" width="100%" alt="悟空：四星之路"></a><br>
 <b><a href="https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8">悟空：四星之路</a></b><br>
 <sub><a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 1.4k · <a href="https://x.com/aniketjart/status/2121793239175119279">▶ 影片</a></sub><br>
 <sub>照著龍珠紅緞帶軍篇做的同人動作遊戲，用 three.js 寫成。還在製作中，目前能玩前兩張地圖。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://heat.pplx.app"><img src="assets/gifs/313.gif" width="100%" alt="VICE '86：霓虹 1986 邁阿密的開放世界駕駛"></a><br>
 <b><a href="https://heat.pplx.app">VICE '86：霓虹 1986 邁阿密的開放世界駕駛</a></b><br>
@@ -230,6 +236,8 @@
 <sub>一個下午、45 億 token。模型、場景與招式全由 Fable 完成，打包成單一 30 MB 的 HTML 檔案。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=mist-locked-mountain-gate-3d-action-game&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/voidlight/"><img src="assets/gifs/413.gif" width="100%" alt="Voidlight Depths — 單一 HTML 檔的太空地城探險"></a><br>
 <b><a href="https://kevintngo.github.io/voidlight/">Voidlight Depths — 單一 HTML 檔的太空地城探險</a></b><br>
@@ -237,8 +245,6 @@
 <sub>整款太空地城探險遊戲只有一個 164 kB 的 HTML 檔。沒有任何素材：貼圖、模型和音效全由程式碼生成。</sub><br>
 <sub><a href="https://github.com/kevintngo/voidlight">原始碼</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://wavedash.com/games/rooftop-rally"><img src="assets/gifs/129.gif" width="100%" alt="Rooftop Rally — Unreal 5.9 的匹克球"></a><br>
 <b><a href="https://wavedash.com/games/rooftop-rally">Rooftop Rally — Unreal 5.9 的匹克球</a></b><br>
@@ -254,14 +260,14 @@
 <sub>受 Townscaper 啟發的沙盒城市建造遊戲。放下幾個方塊，看它們變成手繪風的小鎮，再看小鎮活起來。瀏覽器打開就能玩。</sub><br>
 <sub><a href="https://github.com/yaoderek/littlecity.io">原始碼</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gtashenzhen.com"><img src="assets/gifs/377.gif" width="100%" alt="GTA Shenzhen"></a><br>
 <b><a href="https://gtashenzhen.com">GTA Shenzhen</a></b><br>
 <sub><a href="https://x.com/KinGao476942">@KinGao476942</a> · ♥ 1.0k · <a href="https://x.com/KinGao476942/status/2123967104601014521">▶ 影片</a></sub><br>
 <sub>用 OpenStreetMap 資料建出的深圳全城：83,182 棟樓、62,088 條路。可以在天上飛、落地開車、搜尋任何地點，晚上還能啟動全城燈光秀。用 Fable 5.2 和 Tripo 三天做成。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://thaxnay.com/ramayana/"><img src="assets/gifs/389.gif" width="100%" alt="Ramayana: The Sacred Fires"></a><br>
 <b><a href="https://thaxnay.com/ramayana/">Ramayana: The Sacred Fires</a></b><br>
@@ -271,22 +277,14 @@
 <td width="33%" valign="top">
 <a href="https://noclipepe.pages.dev/chase"><img src="assets/gifs/406.gif" width="100%" alt="Red Clay Chase — 紅土路上的警匪追車"></a><br>
 <b><a href="https://noclipepe.pages.dev/chase">Red Clay Chase — 紅土路上的警匪追車</a></b><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 872 · <a href="https://x.com/noclipepe/status/2124805085393813586">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 875 · <a href="https://x.com/noclipepe/status/2124805085393813586">▶ 影片</a></sub><br>
 <sub>GTA 風格的警匪追車，瀏覽器打開就能玩。沒用遊戲引擎，也沒用任何素材。作者說 Fable 5.2 花了 2.5 小時、115 美元。</sub><br>
 <sub><a href="https://github.com/noclipepe/red-clay-chase">原始碼</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin"><img src="assets/gifs/002.gif" width="100%" alt="Three Games（Saltline · The Clockmaker's Heart · Tidewright）"></a><br>
-<b><a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin">Three Games（Saltline · The Clockmaker's Heart · Tidewright）</a></b><br>
-<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 803 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ 影片</a></sub><br>
-<sub>由 Felix Rieseberg 署名：「所有遊戲皆以 Claude Fable 5.2 製作。初稿，無人工回饋。」發表當天轉發最多的連結。</sub><br>
-<sub><a href="https://claude.ai/artifact/6MjtQjf4ee1ZZjEpafaEpa">The Clockmaker's Heart</a> · <a href="https://claude.ai/artifact/JTgyEMn7sn1q2riWrMb7D4">Tidewright</a></sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=three-games-saltline-the-clockmaker-s-heart-tidewright&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.zh-TW.md">查看全部 126 個 →</a></b></p>
+<p align="center"><b><a href="all/games.zh-TW.md">查看全部 128 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -342,7 +340,7 @@
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="assets/gifs/136.gif" width="100%" alt="Rome, AD 320"></a><br>
 <b><a href="https://fable-rome.surge.sh/">Rome, AD 320</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 975 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 974 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ 影片</a></sub><br>
 <sub>一則提示，Fable 5.2（Max）連跑一整夜，$2,618。</sub><br>
 <sub><a href="https://x.com/petergostev/status/2120167560700383572">📝 作者公開的提示詞（免費）</a></sub>
 </td>
@@ -364,7 +362,7 @@
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="assets/gifs/422.gif" width="100%" alt="Exponential — 瀏覽器裡的第一人稱飛船"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — 瀏覽器裡的第一人稱飛船</a></b><br>
-<sub>🆕 · <a href="https://x.com/scottstts">@scottstts</a> · ♥ 794 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 800 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 影片</a></sub><br>
 <sub>由 Fable 5.2 打下基礎、再用 neon 持續打磨的第一人稱 3D 飛船體驗。以 WebGPU、物理光照和空間音效打造，讓你從內到外探索一艘完整的擬真飛船。</sub>
 </td>
 <td width="33%" valign="top">
@@ -472,7 +470,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.zh-TW.md">查看全部 57 個 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.zh-TW.md">查看全部 58 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -639,7 +637,7 @@
 <td width="33%" valign="top">
 <a href="https://where-is-everybody-fermi.netlify.app/"><img src="assets/gifs/146.gif" width="100%" alt="Where Is Everybody?"></a><br>
 <b><a href="https://where-is-everybody-fermi.netlify.app/">Where Is Everybody?</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 457 · <a href="https://x.com/emollick/status/2120359214157603139">原文</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 458 · <a href="https://x.com/emollick/status/2120359214157603139">原文</a></sub><br>
 <sub>被要求「解決費米悖論」：它整理資料、檢驗假說，並對著批評者做壓力測試。</sub><br>
 <sub><a href="https://resolving-the-great-silence.netlify.app/">Gemini Carbon version</a></sub><br>
 <sub><a href="https://x.com/emollick/status/2120359214157603139">📝 作者公開的提示詞（免費）</a></sub>
@@ -647,7 +645,7 @@
 <td width="33%" valign="top">
 <a href="https://gsplan.org"><img src="assets/gifs/206.gif" width="100%" alt="Galatasaray 座位視野"></a><br>
 <b><a href="https://gsplan.org">Galatasaray 座位視野</a></b><br>
-<sub><a href="https://x.com/molenbeek84">@molenbeek84</a> · ♥ 429 · <a href="https://x.com/molenbeek84/status/2120847639411331097">原文</a></sub><br>
+<sub><a href="https://x.com/molenbeek84">@molenbeek84</a> · ♥ 430 · <a href="https://x.com/molenbeek84/status/2120847639411331097">原文</a></sub><br>
 <sub>買票前就能看到 RAMS Park 每個看台區望向球場的視野。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=galatasaray-seat-view&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
@@ -661,7 +659,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.zh-TW.md">查看全部 61 個 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.zh-TW.md">查看全部 64 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -672,7 +670,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/crimson-loong"><img src="assets/gifs/246.gif" width="100%" alt="Crimson Loong"></a><br>
 <b><a href="https://github.com/ChetasLua/crimson-loong">Crimson Loong</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.7k · <a href="https://x.com/chetaslua/status/2121176151234330707">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 3.8k · <a href="https://x.com/chetaslua/status/2121176151234330707">▶ 影片</a></sub><br>
 <sub>以 three.js 製作的 90 秒龍影片，純程式碼，無外部素材。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=crimson-loong&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
@@ -707,7 +705,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mechanical-moon"><img src="assets/gifs/336.gif" width="100%" alt="Mechanical Moon"></a><br>
 <b><a href="https://github.com/Leonxlnx/mechanical-moon">Mechanical Moon</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 359 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 357 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ 影片</a></sub><br>
 <sub>45 秒的 Blender 程序化短片：裂開的月亮裡藏著金色發條巨構，完全用 Python 腳本打造，以 EEVEE 算圖。</sub>
 </td>
 </tr>
@@ -778,7 +776,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/blackout"><img src="assets/gifs/052.gif" width="100%" alt="Blackout"></a><br>
 <b><a href="https://github.com/anstapnever/blackout">Blackout</a></b><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 118 · <a href="https://x.com/anstapnever/status/2119915123070644263">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 117 · <a href="https://x.com/anstapnever/status/2119915123070644263">▶ 影片</a></sub><br>
 <sub>79 秒動畫短片，全部由程式碼完成。</sub><br>
 <sub><a href="https://x.com/anstapnever/status/2119915123070644263">📝 作者公開的提示詞（免費）</a></sub>
 </td>
@@ -863,17 +861,17 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/cammakingminds/status/2126813929586471129"><img src="assets/gifs/436.gif" width="100%" alt="Fable 5.2 試著不用文字描述代數量子重力"></a><br>
+<b><a href="https://x.com/cammakingminds/status/2126813929586471129">Fable 5.2 試著不用文字描述代數量子重力</a></b><br>
+<sub>🆕 · <a href="https://x.com/cammakingminds">@cammakingminds</a> · ♥ 5.1k · <a href="https://x.com/cammakingminds/status/2126813929586471129">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/matabee_GTO/status/2120995946372985144"><img src="assets/gifs/254.gif" width="100%" alt="一則提示：做出你能做出的最令人不適的影片"></a><br>
 <b><a href="https://x.com/matabee_GTO/status/2120995946372985144">一則提示：做出你能做出的最令人不適的影片</a></b><br>
 <sub><a href="https://x.com/matabee_GTO">@matabee_GTO</a> · ♥ 5.0k · <a href="https://x.com/matabee_GTO/status/2120995946372985144">▶ 影片</a></sub><br>
 <br>
 <sub><a href="https://x.com/matabee_GTO/status/2120995946372985144">📝 作者公開的提示詞（免費）</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/cammakingminds/status/2126813929586471129"><img src="assets/gifs/436.gif" width="100%" alt="Fable 5.2 試著不用文字描述代數量子重力"></a><br>
-<b><a href="https://x.com/cammakingminds/status/2126813929586471129">Fable 5.2 試著不用文字描述代數量子重力</a></b><br>
-<sub>🆕 · <a href="https://x.com/cammakingminds">@cammakingminds</a> · ♥ 5.0k · <a href="https://x.com/cammakingminds/status/2126813929586471129">▶ 影片</a></sub><br>
-
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/JungleSilicon/status/2121782359901212987"><img src="assets/gifs/291.gif" width="100%" alt="像素風高斯潑濺"></a><br>
@@ -990,8 +988,8 @@
 
 ## 📰 更新
 
-- **2026-11-30**：新增 12 個作品和 3 個影片展示。
+- **2026-12-01**：新增 7 個作品和 0 個影片展示。
+- **2026-11-30**：新增 11 個作品和 3 個影片展示。
 - **2026-11-28**：新增 2 個作品和 0 個影片展示。
 - **2026-11-27**：新增 8 個作品和 1 個影片展示。
-- **2026-11-26**：新增 2 個作品和 0 個影片展示。
 - **2026-11-10**：首版，57 個作品 + 61 個影片展示，每個都有動圖預覽。
