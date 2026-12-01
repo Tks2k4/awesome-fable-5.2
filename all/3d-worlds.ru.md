@@ -1,4 +1,4 @@
-# 🌍 3D-миры и сцены · все 58
+# 🌍 3D-миры и сцены · все 59
 
 [← Назад к списку](../README.ru.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · **Русский**
 
@@ -76,7 +76,7 @@
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="../assets/gifs/422.gif" width="100%" alt="Exponential — космический корабль от первого лица в браузере"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — космический корабль от первого лица в браузере</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 800 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 803 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Видео</a></sub><br>
 <sub>Трёхмерный опыт космического корабля от первого лица, основу которого заложил Fable 5.2, а neon продолжал дорабатывать. Сделан на WebGPU с физически корректным освещением и пространственным звуком и позволяет исследовать полноценный фотореалистичный корабль изнутри наружу.</sub>
 </td>
 <td width="33%" valign="top">
@@ -88,7 +88,7 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/the-blue-hour"><img src="../assets/gifs/387.gif" width="100%" alt="The Blue Hour — ночной город в стиле ар-деко"></a><br>
 <b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour — ночной город в стиле ар-деко</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 661 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 660 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Видео</a></sub><br>
 <sub>3D-сцена в стиле ар-деко из мультсериала о Бэтмене, целиком нарисованная кодом. Открытый исходный код.</sub>
 </td>
 </tr>
@@ -96,7 +96,7 @@
 <td width="33%" valign="top">
 <a href="https://supernatural-ft.vercel.app/fire-in-ice"><img src="../assets/gifs/221.gif" width="100%" alt="Fire in Ice"></a><br>
 <b><a href="https://supernatural-ft.vercel.app/fire-in-ice">Fire in Ice</a></b><br>
-<sub><a href="https://x.com/tkm_hmng8">@tkm_hmng8</a> · ♥ 551 · <a href="https://x.com/tkm_hmng8/status/2120813043101946324">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/tkm_hmng8">@tkm_hmng8</a> · ♥ 550 · <a href="https://x.com/tkm_hmng8/status/2120813043101946324">▶ Видео</a></sub><br>
 <sub>Реалистичный огонь, горящий внутри льда, на чистом WebGPU без three.js.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=fire-in-ice&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
@@ -161,6 +161,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — мир для сёрфинга внутри цилиндра О'Нила"></a><br>
+<b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — мир для сёрфинга внутри цилиндра О'Нила</a></b><br>
+<sub>🆕 · <a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 213 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Видео</a></sub><br>
+<sub>Исследуйте пустыню, снега и луга на внутренней поверхности цилиндра О'Нила — на доске или с джетпаком. three.js + WebGPU, сделано с Claude Fable 5.2 за несколько дней.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/2PBXuQAnWDS2NpiPXHNLfL"><img src="../assets/gifs/028.gif" width="100%" alt="Orca Jelly"></a><br>
 <b><a href="https://claude.ai/artifact/2PBXuQAnWDS2NpiPXHNLfL">Orca Jelly</a></b><br>
 <sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 204 · <a href="https://x.com/vib3coded/status/2119951060752375827">▶ Видео</a></sub><br>
@@ -174,6 +180,8 @@
 <sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · ♥ 198 · <a href="https://x.com/KanaWorks_AI/status/2121413647213932688">▶ Видео</a></sub><br>
 <sub>Целая планета меньше чем в 320 КБ кода. Летите от моря и лугов сквозь цветение сакуры в космос, прямо в браузере.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://zalo.github.io/LanternTown/town/"><img src="../assets/gifs/404.gif" width="100%" alt="LanternTown — городская площадь в свете фонарей"></a><br>
 <b><a href="https://zalo.github.io/LanternTown/town/">LanternTown — городская площадь в свете фонарей</a></b><br>
@@ -181,12 +189,10 @@
 <sub>Экспериментальная городская площадь на three.js. Все ассеты заданы параметрически, а освещение запечено в цвета вершин, поэтому работает легко.</sub><br>
 <sub><a href="https://github.com/zalo/LanternTown">Исходный код</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/sky-islands"><img src="../assets/gifs/411.gif" width="100%" alt="Sky Islands — полёт среди парящих островов над морем облаков"></a><br>
 <b><a href="https://starknightt.github.io/sky-islands">Sky Islands — полёт среди парящих островов над морем облаков</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 164 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 166 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ Видео</a></sub><br>
 <sub>Парящие острова, водопады и море облаков, сквозь которое можно летать. Всё это — один HTML-файл размером меньше 100 КБ.</sub><br>
 <sub><a href="https://github.com/StarKnightt/sky-islands">Исходный код</a></sub>
 </td>
@@ -197,26 +203,20 @@
 <sub>30 минут, 12,81 $.</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2120104517282775514">📝 Промпт автора (бесплатно)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/beautiful-wonderland"><img src="../assets/gifs/301.gif" width="100%" alt="Beautiful Wonderland"></a><br>
 <b><a href="https://github.com/Leonxlnx/beautiful-wonderland">Beautiful Wonderland</a></b><br>
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 148 · <a href="https://x.com/LexnLin/status/2122056542778535977">▶ Видео</a></sub><br>
 <sub>Маленький нарисованный мир на three.js и 40-секундный 4K-ролик, отрендеренный из него.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/impossible-spaces"><img src="../assets/gifs/135.gif" width="100%" alt="Impossible Spaces"></a><br>
 <b><a href="https://patch.gg/blendi/impossible-spaces">Impossible Spaces</a></b><br>
 <sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 139 · <a href="https://x.com/BlendiByl/status/2120314459793355262">▶ Видео</a></sub><br>
 <sub>Психоделический опыт с «невозможными пространствами». Открытый исходный код.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=impossible-spaces&ref=gh"><b>✨ Получить промпт</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — мир для сёрфинга внутри цилиндра О'Нила"></a><br>
-<b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — мир для сёрфинга внутри цилиндра О'Нила</a></b><br>
-<sub>🆕 · <a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 139 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Видео</a></sub><br>
-<sub>Исследуйте пустыню, снега и луга на внутренней поверхности цилиндра О'Нила — на доске или с джетпаком. three.js + WebGPU, сделано с Claude Fable 5.2 за несколько дней.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/HCzUsvWqERjQcgJjRuUUFo"><img src="../assets/gifs/386.gif" width="100%" alt="Rain-Soaked Noodle Stall — пиксельная диорама"></a><br>
@@ -408,6 +408,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://tbm-teardown.pages.dev/"><img src="../assets/gifs/447.gif" width="100%" alt="TBM Teardown — 3D-разнесённый вид тоннелепроходческого щита"></a><br>
+<b><a href="https://tbm-teardown.pages.dev/">TBM Teardown — 3D-разнесённый вид тоннелепроходческого щита</a></b><br>
+<sub>🆕 · <a href="https://x.com/miles_mazy">@miles_mazy</a> · ♥ 6 · <a href="https://x.com/miles_mazy/status/2127747957340385589">▶ Видео</a></sub><br>
+<sub>Интерактивный разнесённый вид тоннелепроходческого щита EPB-6280: его можно вращать и разбирать слой за слоем. Автор сделал его для ребёнка после похода в музей метро. Fable 5.2 + three.js.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/FETrKoitcqxPQjbQvZd79C"><img src="../assets/gifs/034.gif" width="100%" alt="Belt Stress Test"></a><br>
 <b><a href="https://claude.ai/artifact/FETrKoitcqxPQjbQvZd79C">Belt Stress Test</a></b><br>
 <sub><a href="https://x.com/fadihares95">@fadihares95</a> · ♥ 4 · <a href="https://x.com/fadihares95/status/2119885634814857500">Пост</a></sub><br>
@@ -421,6 +427,8 @@
 <sub>«Bring a 3D castle to life in an HTML file». WebGL2 вручную, без библиотек, ~5 500 деревьев, смена дня и ночи.</sub><br>
 <sub><a href="https://x.com/L34342Lin/status/2120030246108066195">📝 Промпт автора (бесплатно)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/UqU4w7jSr6pzF2McsbyQjJ"><img src="../assets/gifs/031.gif" width="100%" alt="Wooden Pagoda Transformation"></a><br>
 <b><a href="https://claude.ai/artifact/UqU4w7jSr6pzF2McsbyQjJ">Wooden Pagoda Transformation</a></b><br>
@@ -428,8 +436,6 @@
 <sub>3 357 деталей собираются в пятиярусную пагоду, которая превращается в мечницу. Музыка вычисляется кодом.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=wooden-pagoda-transformation&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://cyrilremacle-byte.github.io/francis-turbine-explorer/"><img src="../assets/gifs/355.gif" width="100%" alt="Francis Turbine Explorer"></a><br>
 <b><a href="https://cyrilremacle-byte.github.io/francis-turbine-explorer/">Francis Turbine Explorer</a></b><br>
