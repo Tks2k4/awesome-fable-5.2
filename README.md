@@ -14,6 +14,8 @@
 
 **🌐 Browse on the web: [fablelist.000ooo.ooo](https://fablelist.000ooo.ooo/)** (searchable, a page for every work)
 
+**🔗 Sister list: [Awesome Opus 5.5](https://github.com/fengyiqicoder/awesome-opus-5.5) · [opuslist.000ooo.ooo](https://opuslist.000ooo.ooo/)** — things built with Claude Opus 5.5
+
 </div>
 
 273 live works and 161 video demos built with Claude Fable 5.2, every link checked 2026-12-01. Updated daily; a ⭐ keeps it coming.

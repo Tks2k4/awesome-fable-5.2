@@ -14,6 +14,8 @@
 
 **🌐 Version web : [fablelist.000ooo.ooo](https://fablelist.000ooo.ooo/fr/)** (recherche, une page par œuvre)
 
+**🔗 Liste sœur: [Awesome Opus 5.5](https://github.com/fengyiqicoder/awesome-opus-5.5) · [opuslist.000ooo.ooo](https://opuslist.000ooo.ooo/fr/)** — créations faites avec Claude Opus 5.5
+
 </div>
 
 273 œuvres en ligne et 161 démos vidéo créées avec Claude Fable 5.2, liens vérifiés le 2026-12-01. Mis à jour chaque jour ; une ⭐ aide à continuer.
