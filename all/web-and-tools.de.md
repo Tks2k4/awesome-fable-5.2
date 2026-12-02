@@ -87,14 +87,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/AlexAtFF/pulp-daw-public"><img src="../assets/gifs/204.gif" width="100%" alt="PULP – eine KI-native DAW"></a><br>
 <b><a href="https://github.com/AlexAtFF/pulp-daw-public">PULP – eine KI-native DAW</a></b><br>
-<sub><a href="https://x.com/The_Alex">@The_Alex</a> · ♥ 949 · <a href="https://x.com/The_Alex/status/2119917226769985785">▶ Video</a></sub><br>
+<sub><a href="https://x.com/The_Alex">@The_Alex</a> · ♥ 948 · <a href="https://x.com/The_Alex/status/2119917226769985785">▶ Video</a></sub><br>
 <sub>Eine native Windows-Digital-Audio-Workstation. Bitte Claude um Musik, und es öffnet die DAW und macht den Song.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/de/prompts/?w=pulp-an-ai-native-daw&ref=gh"><b>✨ Prompt holen</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="../assets/gifs/420.gif" width="100%" alt="Chatarunga — eine abhängigkeitsfreie Schach-Engine in Rust"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — eine abhängigkeitsfreie Schach-Engine in Rust</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 904 · <a href="https://x.com/deedydas/status/2126140365208224057">Post</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 905 · <a href="https://x.com/deedydas/status/2126140365208224057">Post</a></sub><br>
 <sub>Eine von Grund auf in Rust geschriebene Schach-Engine ohne Abhängigkeiten, ELO 3533, unter den Top 50–100 weltweit. Sie holt 37% gegen die Nummer-eins-Engine Stockfish und setzt sie in 7% der Partien matt. Vollständig Open Source, erstellt mit rund 50 $ Rechenleistung über Fable und einige weitere Werkzeuge.</sub>
 </td>
 </tr>
@@ -115,7 +115,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://itspsneha.com/supplements"><img src="../assets/gifs/037.gif" width="100%" alt="Which Vitamins to Buy in India"></a><br>
 <b><a href="https://itspsneha.com/supplements">Which Vitamins to Buy in India</a></b><br>
-<sub><a href="https://x.com/itspsneha">@itspsneha</a> · ♥ 738 · <a href="https://x.com/itspsneha/status/2120048494761451974">Post</a></sub><br>
+<sub><a href="https://x.com/itspsneha">@itspsneha</a> · ♥ 737 · <a href="https://x.com/itspsneha/status/2120048494761451974">Post</a></sub><br>
 <sub>Entstanden nach dem Lesen von Laborberichten zu 109 getesteten Chargen.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/de/prompts/?w=which-vitamins-to-buy-in-india&ref=gh"><b>✨ Prompt holen</b></a></sub>
 </td>
@@ -124,7 +124,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://v2.video/riley/the-history-of-writing/v1"><img src="../assets/gifs/039.gif" width="100%" alt="The History of Writing"></a><br>
 <b><a href="https://v2.video/riley/the-history-of-writing/v1">The History of Writing</a></b><br>
-<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 666 · <a href="https://x.com/rileybrown/status/2119946022767980985">▶ Video</a></sub><br>
+<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 664 · <a href="https://x.com/rileybrown/status/2119946022767980985">▶ Video</a></sub><br>
 <sub>Ein interaktiver Film aus einem Prompt; Prompt und Dateien sind geteilt.</sub><br>
 <sub><a href="https://x.com/rileybrown/status/2119946022767980985">📝 Prompt des Creators (kostenlos)</a></sub>
 </td>
@@ -135,13 +135,19 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Fable 5.2 rekonstruierte W. H. Audens Kurs, den „schwersten in den Geisteswissenschaften“, aus einem obskuren Buch im Internet Archive und verstreuten Notizen.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://omage1.xyz"><img src="../assets/gifs/337.gif" width="100%" alt="omage-1: der OP-1 Field Synth im Browser"></a><br>
-<b><a href="https://omage1.xyz">omage-1: der OP-1 Field Synth im Browser</a></b><br>
-<sub><a href="https://x.com/jamesmbickerton">@jamesmbickerton</a> · ♥ 573 · <a href="https://x.com/jamesmbickerton/status/2122688041219133815">▶ Video</a></sub><br>
-<sub>Eine inoffizielle Hommage, die den OP-1 Field von Teenage Engineering als Browser-App nachbaut, die man sofort spielen kann.</sub>
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth — ein Harsh-Noise-Modularsynth mit Pachinko-Optik"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — ein Harsh-Noise-Modularsynth mit Pachinko-Optik</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 576 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
+<sub>Ein völlig übersteuerter Harsh-Noise-Modularsynthesizer mit überdrehter Pachinko-Optik, inspiriert von hyperbarocker Ästhetik. Frei patchbar, mit zufälligen Presets und Punch-in-Effekten. Gebaut mit Fable 5.2, Opus 5.5 und Astra 6.2.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://omage1.xyz"><img src="../assets/gifs/337.gif" width="100%" alt="omage-1: der OP-1 Field Synth im Browser"></a><br>
+<b><a href="https://omage1.xyz">omage-1: der OP-1 Field Synth im Browser</a></b><br>
+<sub><a href="https://x.com/jamesmbickerton">@jamesmbickerton</a> · ♥ 571 · <a href="https://x.com/jamesmbickerton/status/2122688041219133815">▶ Video</a></sub><br>
+<sub>Eine inoffizielle Hommage, die den OP-1 Field von Teenage Engineering als Browser-App nachbaut, die man sofort spielen kann.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/4P1urBdptp6gWiJo3R6Vpv"><img src="../assets/gifs/333.gif" width="100%" alt="Breakcore-Video-Sampler"></a><br>
 <b><a href="https://claude.ai/artifact/4P1urBdptp6gWiJo3R6Vpv">Breakcore-Video-Sampler</a></b><br>
@@ -151,17 +157,17 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://www.bubbbly.com/christmas-cards"><img src="../assets/gifs/315.gif" width="100%" alt="Christmas Cards: interaktive Weihnachtskarten"></a><br>
 <b><a href="https://www.bubbbly.com/christmas-cards">Christmas Cards: interaktive Weihnachtskarten</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 484 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 485 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ Video</a></sub><br>
 <sub>Eine Reihe interaktiver Weihnachtskarten, etwa eine Katze mit rotem Schal auf der Fensterbank, die dem Schneefall zusieht.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq"><img src="../assets/gifs/359.gif" width="100%" alt="Kastle Sim"></a><br>
 <b><a href="https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq">Kastle Sim</a></b><br>
 <sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 469 · <a href="https://x.com/parhelion318/status/2123344270732202421">▶ Video</a></sub><br>
 <sub>Eine Browser-Simulation des Mini-Modularsynths Bastl Kastle: Kabel stecken, an den Reglern drehen, und er klingt.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://where-is-everybody-fermi.netlify.app/"><img src="../assets/gifs/146.gif" width="100%" alt="Where Is Everybody?"></a><br>
 <b><a href="https://where-is-everybody-fermi.netlify.app/">Where Is Everybody?</a></b><br>
@@ -177,6 +183,8 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Sieh die Aussicht aufs Spielfeld von jedem Block im RAMS Park, bevor du ein Ticket kaufst.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/de/prompts/?w=galatasaray-seat-view&ref=gh"><b>✨ Prompt holen</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://rubber-hose-ui.vercel.app"><img src="../assets/gifs/332.gif" width="100%" alt="Rubber Hose UI: Bedienelemente als Cartoonfiguren der 1930er"></a><br>
 <b><a href="https://rubber-hose-ui.vercel.app">Rubber Hose UI: Bedienelemente als Cartoonfiguren der 1930er</a></b><br>
@@ -184,19 +192,11 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Elf Web-Bedienelemente im Rubber-Hose-Stil: Der Slider ist eine Posaune, der Toast ein Toaster, und der Button bekommt bei jedem Klick ein blaues Auge. Reines JS und canvas, keine Abhängigkeiten, Open Source.</sub><br>
 <sub><a href="https://github.com/finktheartist/rubber-hose-ui">Quellcode</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/21kNbBUfWZ1pmQGQuYYNQW"><img src="../assets/gifs/443.gif" width="100%" alt="Tape Ambient Setup — ein Ambient-Instrument aus Tape-Loops"></a><br>
 <b><a href="https://claude.ai/artifact/21kNbBUfWZ1pmQGQuYYNQW">Tape Ambient Setup — ein Ambient-Instrument aus Tape-Loops</a></b><br>
 <sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 347 · <a href="https://x.com/parhelion318/status/2126537926393880831">▶ Video</a></sub><br>
 <sub>Ein Tape-Ambient-Setup im Browser, jetzt mit Circuit-Bent-Spielzeugklavieren, kaputten CDs und Kassetten, Kontaktmikrofonen und mehr. Gemacht mit Fable 5.2, Opus und einigen anderen Agenten.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth — ein Harsh-Noise-Modularsynth mit Pachinko-Optik"></a><br>
-<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — ein Harsh-Noise-Modularsynth mit Pachinko-Optik</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 317 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
-<sub>Ein völlig übersteuerter Harsh-Noise-Modularsynthesizer mit überdrehter Pachinko-Optik, inspiriert von hyperbarocker Ästhetik. Frei patchbar, mit zufälligen Presets und Punch-in-Effekten. Gebaut mit Fable 5.2, Opus 5.5 und Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://bigfatfish.cc"><img src="../assets/gifs/362.gif" width="100%" alt="Big Fat Fish's Tank"></a><br>
@@ -286,7 +286,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://crt-ident.vercel.app"><img src="../assets/gifs/444.gif" width="100%" alt="CRT Ident — dein Name als Logo-Animation von 1986"></a><br>
 <b><a href="https://crt-ident.vercel.app">CRT Ident — dein Name als Logo-Animation von 1986</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 110 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 120 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ Video</a></sub><br>
 <sub>Namen eintippen und einen Logo-Ident im CRT-Stil von 1986 bekommen. Der Autor hat damit einen für Bethesda gemacht.</sub>
 </td>
 </tr>
@@ -316,7 +316,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="http://samuelfitoussi.com/detecteur"><img src="../assets/gifs/429.gif" width="100%" alt="AI Text Detector — ohne trainiertes neuronales Netz"></a><br>
 <b><a href="http://samuelfitoussi.com/detecteur">AI Text Detector — ohne trainiertes neuronales Netz</a></b><br>
-<sub>🆕 · <a href="https://x.com/SamuelFitouss10">@SamuelFitouss10</a> · ♥ 65 · <a href="https://x.com/SamuelFitouss10/status/2127114106000101415">Post</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SamuelFitouss10">@SamuelFitouss10</a> · ♥ 66 · <a href="https://x.com/SamuelFitouss10/status/2127114106000101415">Post</a></sub><br>
 <sub>Ein KI-Text-Detektor, der ohne das Training eines neuronalen Netzes auskommt. Claude verdichtet jeden Satz zu Notizen in einer anderen Sprache, ein zweiter Claude schreibt den Text auf drei Arten neu, und die Neufassungen werden mit dem Original verglichen. Der Autor nennt unter 1% Fehlalarme.</sub>
 </td>
 <td width="33%" valign="top">

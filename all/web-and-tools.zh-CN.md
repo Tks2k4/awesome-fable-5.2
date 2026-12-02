@@ -87,14 +87,14 @@
 <td width="33%" valign="top">
 <a href="https://github.com/AlexAtFF/pulp-daw-public"><img src="../assets/gifs/204.gif" width="100%" alt="PULP AI 原生音频工作站"></a><br>
 <b><a href="https://github.com/AlexAtFF/pulp-daw-public">PULP AI 原生音频工作站</a></b><br>
-<sub><a href="https://x.com/The_Alex">@The_Alex</a> · ♥ 949 · <a href="https://x.com/The_Alex/status/2119917226769985785">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/The_Alex">@The_Alex</a> · ♥ 948 · <a href="https://x.com/The_Alex/status/2119917226769985785">▶ 视频</a></sub><br>
 <sub>Windows 原生 DAW；让 Claude 做音乐时它会自己打开这个工作站编曲</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=pulp-an-ai-native-daw&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="../assets/gifs/420.gif" width="100%" alt="Chatarunga 零依赖 Rust 象棋引擎"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga 零依赖 Rust 象棋引擎</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 904 · <a href="https://x.com/deedydas/status/2126140365208224057">原帖</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 905 · <a href="https://x.com/deedydas/status/2126140365208224057">原帖</a></sub><br>
 <sub>从零用 Rust 写的国际象棋引擎，零依赖，ELO 3533，能排进全球前 50–100；对阵头号引擎 Stockfish 胜率 37%、7% 的对局能将死它；全部开源，约 50 美元算力由 Fable 搭配其他工具写成</sub>
 </td>
 </tr>
@@ -115,7 +115,7 @@
 <td width="33%" valign="top">
 <a href="https://itspsneha.com/supplements"><img src="../assets/gifs/037.gif" width="100%" alt="印度维生素该买哪些"></a><br>
 <b><a href="https://itspsneha.com/supplements">印度维生素该买哪些</a></b><br>
-<sub><a href="https://x.com/itspsneha">@itspsneha</a> · ♥ 738 · <a href="https://x.com/itspsneha/status/2120048494761451974">原帖</a></sub><br>
+<sub><a href="https://x.com/itspsneha">@itspsneha</a> · ♥ 737 · <a href="https://x.com/itspsneha/status/2120048494761451974">原帖</a></sub><br>
 <sub>读了 109 批检测报告做成的指南页</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=which-vitamins-to-buy-in-india&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
@@ -124,7 +124,7 @@
 <td width="33%" valign="top">
 <a href="https://v2.video/riley/the-history-of-writing/v1"><img src="../assets/gifs/039.gif" width="100%" alt="写作史（交互片）"></a><br>
 <b><a href="https://v2.video/riley/the-history-of-writing/v1">写作史（交互片）</a></b><br>
-<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 666 · <a href="https://x.com/rileybrown/status/2119946022767980985">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 664 · <a href="https://x.com/rileybrown/status/2119946022767980985">▶ 视频</a></sub><br>
 <sub>一条提示词</sub><br>
 <sub><a href="https://x.com/rileybrown/status/2119946022767980985">📝 作者公开的提示词（免费）</a></sub>
 </td>
@@ -135,13 +135,19 @@
 <sub>让它复原诗人奥登 1941 年那门「人文学科最难」的课：从互联网档案馆的旧书和零散笔记里拼出可读的课程</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://omage1.xyz"><img src="../assets/gifs/337.gif" width="100%" alt="omage-1 浏览器里的 OP-1 Field 合成器"></a><br>
-<b><a href="https://omage1.xyz">omage-1 浏览器里的 OP-1 Field 合成器</a></b><br>
-<sub><a href="https://x.com/jamesmbickerton">@jamesmbickerton</a> · ♥ 573 · <a href="https://x.com/jamesmbickerton/status/2122688041219133815">▶ 视频</a></sub><br>
-<sub>把 Teenage Engineering 的 OP-1 Field 做成浏览器应用的非官方致敬版，打开就能弹</sub>
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 576 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
+<sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://omage1.xyz"><img src="../assets/gifs/337.gif" width="100%" alt="omage-1 浏览器里的 OP-1 Field 合成器"></a><br>
+<b><a href="https://omage1.xyz">omage-1 浏览器里的 OP-1 Field 合成器</a></b><br>
+<sub><a href="https://x.com/jamesmbickerton">@jamesmbickerton</a> · ♥ 571 · <a href="https://x.com/jamesmbickerton/status/2122688041219133815">▶ 视频</a></sub><br>
+<sub>把 Teenage Engineering 的 OP-1 Field 做成浏览器应用的非官方致敬版，打开就能弹</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/4P1urBdptp6gWiJo3R6Vpv"><img src="../assets/gifs/333.gif" width="100%" alt="Breakcore 视频采样器"></a><br>
 <b><a href="https://claude.ai/artifact/4P1urBdptp6gWiJo3R6Vpv">Breakcore 视频采样器</a></b><br>
@@ -151,17 +157,17 @@
 <td width="33%" valign="top">
 <a href="https://www.bubbbly.com/christmas-cards"><img src="../assets/gifs/315.gif" width="100%" alt="Christmas Cards 互动圣诞贺卡"></a><br>
 <b><a href="https://www.bubbbly.com/christmas-cards">Christmas Cards 互动圣诞贺卡</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 484 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 485 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ 视频</a></sub><br>
 <sub>一组可以互动的圣诞贺卡，比如围红围巾的猫在窗台上看雪</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq"><img src="../assets/gifs/359.gif" width="100%" alt="Kastle Sim 口袋模块合成器模拟"></a><br>
 <b><a href="https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq">Kastle Sim 口袋模块合成器模拟</a></b><br>
 <sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 469 · <a href="https://x.com/parhelion318/status/2123344270732202421">▶ 视频</a></sub><br>
 <sub>在浏览器里模拟 Bastl Kastle 迷你模块合成器，能接线、拧旋钮出声</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://where-is-everybody-fermi.netlify.app/"><img src="../assets/gifs/146.gif" width="100%" alt="Where is everybody? 费米悖论调查"></a><br>
 <b><a href="https://where-is-everybody-fermi.netlify.app/">Where is everybody? 费米悖论调查</a></b><br>
@@ -177,6 +183,8 @@
 <sub>买票前看 RAMS Park 每个看台位置看到的球场</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=galatasaray-seat-view&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://rubber-hose-ui.vercel.app"><img src="../assets/gifs/332.gif" width="100%" alt="Rubber Hose UI 1930 年代卡通风控件"></a><br>
 <b><a href="https://rubber-hose-ui.vercel.app">Rubber Hose UI 1930 年代卡通风控件</a></b><br>
@@ -184,19 +192,11 @@
 <sub>11 个网页控件全是橡皮管卡通角色：滑块是长号，提示框是烤面包机，按钮每按一次多一只黑眼圈；原生 JS 加 canvas，无依赖，开源</sub><br>
 <sub><a href="https://github.com/finktheartist/rubber-hose-ui">源码</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/21kNbBUfWZ1pmQGQuYYNQW"><img src="../assets/gifs/443.gif" width="100%" alt="Tape Ambient Setup 磁带氛围音乐台"></a><br>
 <b><a href="https://claude.ai/artifact/21kNbBUfWZ1pmQGQuYYNQW">Tape Ambient Setup 磁带氛围音乐台</a></b><br>
 <sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 347 · <a href="https://x.com/parhelion318/status/2126537926393880831">▶ 视频</a></sub><br>
 <sub>浏览器里的磁带氛围音乐装置，新加了电路改装的玩具钢琴、坏掉的 CD 和磁带、接触式麦克风等音源；Fable 5.2 + Opus 和其他几个 Agent 做的</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
-<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 317 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
-<sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://bigfatfish.cc"><img src="../assets/gifs/362.gif" width="100%" alt="大肥鱼的鱼缸 手账贴纸风个人站"></a><br>
@@ -286,7 +286,7 @@
 <td width="33%" valign="top">
 <a href="https://crt-ident.vercel.app"><img src="../assets/gifs/444.gif" width="100%" alt="CRT Ident 把名字做成 1986 年的片头标志"></a><br>
 <b><a href="https://crt-ident.vercel.app">CRT Ident 把名字做成 1986 年的片头标志</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 110 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 120 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ 视频</a></sub><br>
 <sub>输入名字，生成一段 1986 年显像管电视风格的标志片头动画；作者用它给 Bethesda 做了一个</sub>
 </td>
 </tr>
@@ -316,7 +316,7 @@
 <td width="33%" valign="top">
 <a href="http://samuelfitoussi.com/detecteur"><img src="../assets/gifs/429.gif" width="100%" alt="AI Text Detector 不训练神经网络的 AI 文本检测器"></a><br>
 <b><a href="http://samuelfitoussi.com/detecteur">AI Text Detector 不训练神经网络的 AI 文本检测器</a></b><br>
-<sub>🆕 · <a href="https://x.com/SamuelFitouss10">@SamuelFitouss10</a> · ♥ 65 · <a href="https://x.com/SamuelFitouss10/status/2127114106000101415">原帖</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SamuelFitouss10">@SamuelFitouss10</a> · ♥ 66 · <a href="https://x.com/SamuelFitouss10/status/2127114106000101415">原帖</a></sub><br>
 <sub>不训练神经网络的 AI 文本检测器：让 Claude 把每句话压成另一种语言的笔记，再由没看过原文的 Claude 重写三遍，和原文比对；作者自测误报率低于 1%，和 Fable 5.2 一起迭代出来</sub>
 </td>
 <td width="33%" valign="top">

@@ -61,7 +61,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/room-at-dawn"><img src="../assets/gifs/219.gif" width="100%" alt="Room at Dawn"></a><br>
 <b><a href="https://github.com/Leonxlnx/room-at-dawn">Room at Dawn</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 856 · <a href="https://x.com/LexnLin/status/2120910879361548565">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 855 · <a href="https://x.com/LexnLin/status/2120910879361548565">▶ Видео</a></sub><br>
 <sub>Фотореалистичная спальня на three.js без готовых моделей и текстур; всё — код.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=room-at-dawn&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
@@ -76,7 +76,7 @@
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="../assets/gifs/422.gif" width="100%" alt="Exponential — космический корабль от первого лица в браузере"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — космический корабль от первого лица в браузере</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 803 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 804 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Видео</a></sub><br>
 <sub>Трёхмерный опыт космического корабля от первого лица, основу которого заложил Fable 5.2, а neon продолжал дорабатывать. Сделан на WebGPU с физически корректным освещением и пространственным звуком и позволяет исследовать полноценный фотореалистичный корабль изнутри наружу.</sub>
 </td>
 <td width="33%" valign="top">
@@ -88,7 +88,7 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/the-blue-hour"><img src="../assets/gifs/387.gif" width="100%" alt="The Blue Hour — ночной город в стиле ар-деко"></a><br>
 <b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour — ночной город в стиле ар-деко</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 660 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 662 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Видео</a></sub><br>
 <sub>3D-сцена в стиле ар-деко из мультсериала о Бэтмене, целиком нарисованная кодом. Открытый исходный код.</sub>
 </td>
 </tr>
@@ -145,26 +145,26 @@
 <sub>Прокручивайте страницу, чтобы лететь со стеклянной бабочкой, которая не может выбраться из оранжереи, через шесть миров. Чистый three.js без файлов моделей и текстур; ушло 1.32 миллиарда токенов и $905 на API.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — мир для сёрфинга внутри цилиндра О'Нила"></a><br>
+<b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — мир для сёрфинга внутри цилиндра О'Нила</a></b><br>
+<sub>🆕 · <a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 230 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Видео</a></sub><br>
+<sub>Исследуйте пустыню, снега и луга на внутренней поверхности цилиндра О'Нила — на доске или с джетпаком. three.js + WebGPU, сделано с Claude Fable 5.2 за несколько дней.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://nkondo-ft.github.io/light-and-debris/"><img src="../assets/gifs/412.gif" width="100%" alt="Light & Debris — расталкивайте светом больше 100 000 осколков"></a><br>
 <b><a href="https://nkondo-ft.github.io/light-and-debris/">Light & Debris — расталкивайте светом больше 100 000 осколков</a></b><br>
 <sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 229 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ Видео</a></sub><br>
 <sub>Ведите свет сквозь больше чем 100 000 осколков и смотрите, как они разлетаются. Положение, скорость и вращение каждого осколка считаются на видеокарте вычислительными шейдерами WebGPU, поэтому физика достаточно лёгкая для веб-страницы.</sub><br>
 <sub><a href="https://github.com/nkondo-ft/light-and-debris">Исходный код</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/R6YBDkAm2GjAC5A65D9djx"><img src="../assets/gifs/142.gif" width="100%" alt="Демо Claude, в которое можно войти"></a><br>
 <b><a href="https://claude.ai/artifact/R6YBDkAm2GjAC5A65D9djx">Демо Claude, в которое можно войти</a></b><br>
 <sub><a href="https://x.com/dfeinition">@dfeinition</a> · ♥ 215 · <a href="https://x.com/dfeinition/status/2120330644261589051">▶ Видео</a></sub><br>
 <sub>Вдохновлено @rileybrown: заходите и садитесь за любой компьютер.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=a-claude-demo-you-can-walk-into&ref=gh"><b>✨ Получить промпт</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — мир для сёрфинга внутри цилиндра О'Нила"></a><br>
-<b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — мир для сёрфинга внутри цилиндра О'Нила</a></b><br>
-<sub>🆕 · <a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 213 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Видео</a></sub><br>
-<sub>Исследуйте пустыню, снега и луга на внутренней поверхности цилиндра О'Нила — на доске или с джетпаком. three.js + WebGPU, сделано с Claude Fable 5.2 за несколько дней.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/2PBXuQAnWDS2NpiPXHNLfL"><img src="../assets/gifs/028.gif" width="100%" alt="Orca Jelly"></a><br>
@@ -192,14 +192,14 @@
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/sky-islands"><img src="../assets/gifs/411.gif" width="100%" alt="Sky Islands — полёт среди парящих островов над морем облаков"></a><br>
 <b><a href="https://starknightt.github.io/sky-islands">Sky Islands — полёт среди парящих островов над морем облаков</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 166 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 168 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ Видео</a></sub><br>
 <sub>Парящие острова, водопады и море облаков, сквозь которое можно летать. Всё это — один HTML-файл размером меньше 100 КБ.</sub><br>
 <sub><a href="https://github.com/StarKnightt/sky-islands">Исходный код</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/9EgZpErM17kH2a9Q3WXW6f"><img src="../assets/gifs/027.gif" width="100%" alt="Voxel World in a Bottle"></a><br>
 <b><a href="https://claude.ai/artifact/9EgZpErM17kH2a9Q3WXW6f">Voxel World in a Bottle</a></b><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 162 · <a href="https://x.com/vib3coded/status/2120104517282775514">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 161 · <a href="https://x.com/vib3coded/status/2120104517282775514">▶ Видео</a></sub><br>
 <sub>30 минут, 12,81 $.</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2120104517282775514">📝 Промпт автора (бесплатно)</a></sub>
 </td>
@@ -280,7 +280,7 @@
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/bridge-layer"><img src="../assets/gifs/415.gif" width="100%" alt="Bridge Layer — мостоукладчик, который можно разобрать"></a><br>
 <b><a href="https://airsup.ai/lab/bridge-layer">Bridge Layer — мостоукладчик, который можно разобрать</a></b><br>
-<sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 48 · <a href="https://x.com/konstantinsaifo/status/2126074879992570105">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 47 · <a href="https://x.com/konstantinsaifo/status/2126074879992570105">▶ Видео</a></sub><br>
 <sub>Бронированный мостоукладчик, который Fable 5.2 спроектировал деталь за деталью, всего 4,370 деталей. Разберите его, задайте ширину реки и смотрите, как он наводит 26-метровый мост с берега на берег.</sub>
 </td>
 <td width="33%" valign="top">
@@ -307,6 +307,14 @@
 <sub><a href="https://github.com/cola5939/pixel-dioramas">Исходный код</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://tbm-teardown.pages.dev/"><img src="../assets/gifs/447.gif" width="100%" alt="TBM Teardown — 3D-разнесённый вид тоннелепроходческого щита"></a><br>
+<b><a href="https://tbm-teardown.pages.dev/">TBM Teardown — 3D-разнесённый вид тоннелепроходческого щита</a></b><br>
+<sub>🆕 · <a href="https://x.com/miles_mazy">@miles_mazy</a> · ♥ 32 · <a href="https://x.com/miles_mazy/status/2127747957340385589">▶ Видео</a></sub><br>
+<sub>Интерактивный разнесённый вид тоннелепроходческого щита EPB-6280: его можно вращать и разбирать слой за слоем. Автор сделал его для ребёнка после похода в музей метро. Fable 5.2 + three.js.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://feelthematrix.com"><img src="../assets/gifs/139.gif" width="100%" alt="Matrix Vibe"></a><br>
 <b><a href="https://feelthematrix.com">Matrix Vibe</a></b><br>
 <sub><a href="https://x.com/tornikegomareli">@tornikegomareli</a> · ♥ 30 · <a href="https://x.com/tornikegomareli/status/2120227696261120225">▶ Видео</a></sub><br>
@@ -314,8 +322,6 @@
 <sub><a href="https://github.com/tornikegomareli/Matrix">Исходный код</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=matrix-vibe&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/pine-hollow/"><img src="../assets/gifs/191.gif" width="100%" alt="Pine Hollow — живой горнолыжный склон"></a><br>
 <b><a href="https://loktar00.github.io/pine-hollow/">Pine Hollow — живой горнолыжный склон</a></b><br>
@@ -330,6 +336,8 @@
 <sub><a href="https://x.com/tokifyi">@tokifyi</a> · ♥ 30 · <a href="https://x.com/tokifyi/status/2121644293270200354">Пост</a></sub><br>
 <sub>Панорама Ванкувера на закате, целиком нарисованная на JavaScript.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/HGk1WNqTgrGEE8ndBkEipB"><img src="../assets/gifs/229.gif" width="100%" alt="Пиксель-арт в 3D-мир"></a><br>
 <b><a href="https://claude.ai/artifact/HGk1WNqTgrGEE8ndBkEipB">Пиксель-арт в 3D-мир</a></b><br>
@@ -337,8 +345,6 @@
 <sub>Пиксель-арт, превращённый в интерактивный 3D-мир, с китом, который показывает, как это было сделано.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=pixel-art-to-3d-world&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://galaxy-dive.vercel.app"><img src="../assets/gifs/141.gif" width="100%" alt="Galaxy Dive"></a><br>
 <b><a href="https://galaxy-dive.vercel.app">Galaxy Dive</a></b><br>
@@ -353,14 +359,14 @@
 <sub>Без референса: один текстовый промпт, один заход. three.js и WebGPU.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=calibre-5-2-watch&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sf-js.webly.site"><img src="../assets/gifs/264.gif" width="100%" alt="Сан-Франциско на золотом часу"></a><br>
 <b><a href="https://sf-js.webly.site">Сан-Франциско на золотом часу</a></b><br>
 <sub><a href="https://x.com/tokifyi">@tokifyi</a> · ♥ 22 · <a href="https://x.com/tokifyi/status/2121367097972531412">▶ Видео</a></sub><br>
 <sub>Один промпт, чистый JavaScript canvas: мост, скайлайн, туман, отражения и кабельный трамвай, без изображений и библиотек.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/7nmzhxeamcunJbKVK32ptz"><img src="../assets/gifs/029.gif" width="100%" alt="Voxel Colosseum"></a><br>
 <b><a href="https://claude.ai/artifact/7nmzhxeamcunJbKVK32ptz">Voxel Colosseum</a></b><br>
@@ -376,6 +382,8 @@
 <sub>Интерактивный 3D-персонаж, чьи глаза следят за курсором: с пружинной физикой костей, поглаживанием по голове, кормлением и нарядами. Модель получена из Tripo 3D через MCP, остальное сделал Fable.</sub><br>
 <sub><a href="https://github.com/GordenSun/dafeiyu-live3d">Исходный код</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://glittery-stardust-885b97.netlify.app"><img src="../assets/gifs/233.gif" width="100%" alt="HX-6 Hexapod, Three Worlds"></a><br>
 <b><a href="https://glittery-stardust-885b97.netlify.app">HX-6 Hexapod, Three Worlds</a></b><br>
@@ -383,8 +391,6 @@
 <sub>Один и тот же 14-килограммовый гексапод на Марсе, Луне и Европе; каждая лапа сама находит опору. Управляйте им сами.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=hx-6-hexapod-three-worlds&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://zondark.com"><img src="../assets/gifs/033.gif" width="100%" alt="One-way Trip to a Black Hole"></a><br>
 <b><a href="https://zondark.com">One-way Trip to a Black Hole</a></b><br>
@@ -398,20 +404,14 @@
 <sub><a href="https://x.com/titepommee">@titepommee</a> · ♥ 8 · <a href="https://x.com/titepommee/status/2121259736217911357">▶ Видео</a></sub><br>
 <sub>Обойдите самолёт, нажмите на дверь, опустится трап, и вы входите: салон, спальня, даже ванная.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://davinci-mechanics.vercel.app/"><img src="../assets/gifs/289.gif" width="100%" alt="Живой кодекс да Винчи"></a><br>
 <b><a href="https://davinci-mechanics.vercel.app/">Живой кодекс да Винчи</a></b><br>
 <sub><a href="https://x.com/CoderRw11326">@CoderRw11326</a> · ♥ 6 · <a href="https://x.com/CoderRw11326/status/2121286814103421012">▶ Видео</a></sub><br>
 <sub>Откройте блокнот — перо набрасывает машины Леонардо, и они превращаются в деревянные механизмы, которые можно крутить и разбирать. Никаких 3D-моделей, текстур и аудиофайлов — всё кодом.</sub><br>
 <sub><a href="https://github.com/coding-nanami/davinci-mechanics">Исходный код</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://tbm-teardown.pages.dev/"><img src="../assets/gifs/447.gif" width="100%" alt="TBM Teardown — 3D-разнесённый вид тоннелепроходческого щита"></a><br>
-<b><a href="https://tbm-teardown.pages.dev/">TBM Teardown — 3D-разнесённый вид тоннелепроходческого щита</a></b><br>
-<sub>🆕 · <a href="https://x.com/miles_mazy">@miles_mazy</a> · ♥ 6 · <a href="https://x.com/miles_mazy/status/2127747957340385589">▶ Видео</a></sub><br>
-<sub>Интерактивный разнесённый вид тоннелепроходческого щита EPB-6280: его можно вращать и разбирать слой за слоем. Автор сделал его для ребёнка после похода в музей метро. Fable 5.2 + three.js.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/FETrKoitcqxPQjbQvZd79C"><img src="../assets/gifs/034.gif" width="100%" alt="Belt Stress Test"></a><br>
