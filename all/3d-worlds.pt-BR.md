@@ -68,7 +68,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://fable-rover.vercel.app"><img src="../assets/gifs/278.gif" width="100%" alt="ER-6 Terrain Explorer — um rover marciano autônomo"></a><br>
 <b><a href="https://fable-rover.vercel.app">ER-6 Terrain Explorer — um rover marciano autônomo</a></b><br>
-<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 844 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 845 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ Vídeo</a></sub><br>
 <sub>O Fable 5.2 projetou uma suspensão rocker-bogie como a dos rovers da NASA e simulou o veículo rodando em terreno alienígena.</sub>
 </td>
 </tr>
@@ -76,7 +76,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="../assets/gifs/422.gif" width="100%" alt="Exponential — uma nave espacial em primeira pessoa no navegador"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — uma nave espacial em primeira pessoa no navegador</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 804 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 806 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Vídeo</a></sub><br>
 <sub>Uma experiência de nave espacial em 3D e primeira pessoa cuja base foi criada pelo Fable 5.2 e que neon continuou aprimorando. Feita com WebGPU, iluminação baseada em física e acústica espacial, permite explorar uma nave fotorrealista completa de dentro para fora.</sub>
 </td>
 <td width="33%" valign="top">
@@ -88,7 +88,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/the-blue-hour"><img src="../assets/gifs/387.gif" width="100%" alt="The Blue Hour — uma cidade art déco à noite"></a><br>
 <b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour — uma cidade art déco à noite</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 662 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 663 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Vídeo</a></sub><br>
 <sub>Uma cena 3D no estilo art déco da série animada do Batman, toda desenhada em código. Código aberto.</sub>
 </td>
 </tr>
@@ -96,14 +96,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://supernatural-ft.vercel.app/fire-in-ice"><img src="../assets/gifs/221.gif" width="100%" alt="Fire in Ice"></a><br>
 <b><a href="https://supernatural-ft.vercel.app/fire-in-ice">Fire in Ice</a></b><br>
-<sub><a href="https://x.com/tkm_hmng8">@tkm_hmng8</a> · ♥ 550 · <a href="https://x.com/tkm_hmng8/status/2120813043101946324">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/tkm_hmng8">@tkm_hmng8</a> · ♥ 549 · <a href="https://x.com/tkm_hmng8/status/2120813043101946324">▶ Vídeo</a></sub><br>
 <sub>Fogo realista queimando dentro do gelo, escrito em WebGPU puro, sem three.js.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=fire-in-ice&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/walking-block"><img src="../assets/gifs/318.gif" width="100%" alt="Walking Block: um prédio soviético que anda"></a><br>
 <b><a href="https://github.com/Leonxlnx/walking-block">Walking Block: um prédio soviético que anda</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 418 · <a href="https://x.com/LexnLin/status/2122359035751989341">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 419 · <a href="https://x.com/LexnLin/status/2122359035751989341">▶ Vídeo</a></sub><br>
 <sub>Um enorme bloco soviético de painéis sobre oito pernas mecânicas atravessa um campo molhado na névoa do entardecer. Geometria, texturas e shaders são código three.js, e um filme de 45 segundos é renderizado a partir da mesma cena.</sub>
 </td>
 <td width="33%" valign="top">
@@ -139,23 +139,23 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://butterfly.kyzo.io"><img src="../assets/gifs/314.gif" width="100%" alt="Hidden Layers: uma borboleta-de-vidro numa estufa"></a><br>
-<b><a href="https://butterfly.kyzo.io">Hidden Layers: uma borboleta-de-vidro numa estufa</a></b><br>
-<sub><a href="https://x.com/ky__zo">@ky__zo</a> · ♥ 230 · <a href="https://x.com/ky__zo/status/2122274109795054036">▶ Vídeo</a></sub><br>
-<sub>Role a página para voar com uma borboleta-de-vidro que não consegue sair de uma estufa por seis mundos. three.js puro, sem arquivos de modelo nem texturas; custou 1.32 bilhão de tokens e $905 de API.</sub>
+<a href="https://nkondo-ft.github.io/light-and-debris/"><img src="../assets/gifs/412.gif" width="100%" alt="Light & Debris — afaste mais de 100.000 fragmentos com a luz"></a><br>
+<b><a href="https://nkondo-ft.github.io/light-and-debris/">Light & Debris — afaste mais de 100.000 fragmentos com a luz</a></b><br>
+<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 233 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ Vídeo</a></sub><br>
+<sub>Mova uma luz por mais de 100.000 fragmentos e veja como eles se espalham. A posição, a velocidade e a rotação de cada fragmento são calculadas na GPU com compute shaders do WebGPU, então a física fica leve o bastante para uma página web.</sub><br>
+<sub><a href="https://github.com/nkondo-ft/light-and-debris">Código-fonte</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — um mundo surfável dentro de um cilindro de O'Neill"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — um mundo surfável dentro de um cilindro de O'Neill</a></b><br>
-<sub>🆕 · <a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 230 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 233 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Vídeo</a></sub><br>
 <sub>Explore deserto, neve e campos no interior de um cilindro de O'Neill, de prancha ou de jetpack. three.js + WebGPU, feito com Claude Fable 5.2 em poucos dias.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://nkondo-ft.github.io/light-and-debris/"><img src="../assets/gifs/412.gif" width="100%" alt="Light & Debris — afaste mais de 100.000 fragmentos com a luz"></a><br>
-<b><a href="https://nkondo-ft.github.io/light-and-debris/">Light & Debris — afaste mais de 100.000 fragmentos com a luz</a></b><br>
-<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 229 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ Vídeo</a></sub><br>
-<sub>Mova uma luz por mais de 100.000 fragmentos e veja como eles se espalham. A posição, a velocidade e a rotação de cada fragmento são calculadas na GPU com compute shaders do WebGPU, então a física fica leve o bastante para uma página web.</sub><br>
-<sub><a href="https://github.com/nkondo-ft/light-and-debris">Código-fonte</a></sub>
+<a href="https://butterfly.kyzo.io"><img src="../assets/gifs/314.gif" width="100%" alt="Hidden Layers: uma borboleta-de-vidro numa estufa"></a><br>
+<b><a href="https://butterfly.kyzo.io">Hidden Layers: uma borboleta-de-vidro numa estufa</a></b><br>
+<sub><a href="https://x.com/ky__zo">@ky__zo</a> · ♥ 230 · <a href="https://x.com/ky__zo/status/2122274109795054036">▶ Vídeo</a></sub><br>
+<sub>Role a página para voar com uma borboleta-de-vidro que não consegue sair de uma estufa por seis mundos. three.js puro, sem arquivos de modelo nem texturas; custou 1.32 bilhão de tokens e $905 de API.</sub>
 </td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/HCzUsvWqERjQcgJjRuUUFo"><img src="../assets/gifs/386.gif" width="100%" alt="Rain-Soaked Noodle Stall — um diorama em pixels"></a><br>
 <b><a href="https://claude.ai/artifact/HCzUsvWqERjQcgJjRuUUFo">Rain-Soaked Noodle Stall — um diorama em pixels</a></b><br>
-<sub><a href="https://x.com/CapyCola">@CapyCola</a> · ♥ 137 · <a href="https://x.com/CapyCola/status/2124115057101664380">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/CapyCola">@CapyCola</a> · ♥ 136 · <a href="https://x.com/CapyCola/status/2124115057101664380">▶ Vídeo</a></sub><br>
 <sub>Uma barraca de macarrão na chuva, lanternas balançando, uma panela de sopa que ninguém está olhando e um gato que ainda não foi embora. Uma cena em pixels que você arrasta e gira para ver de qualquer ângulo, feita com Fable 5.2 e Ink Studio.</sub><br>
 <sub><a href="https://github.com/cola5939/pixel-dioramas">Código-fonte</a></sub>
 </td>
@@ -278,11 +278,19 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Uma obra interativa para a web. Atravesse um portal para cada novo mundo com um mergulho, um salto ou uma estrela. A garota e os cenários são Gaussian splats, cada um gerado a partir de uma única imagem.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://tbm-teardown.pages.dev/"><img src="../assets/gifs/447.gif" width="100%" alt="TBM Teardown — vista 3D explodida de uma tuneladora"></a><br>
+<b><a href="https://tbm-teardown.pages.dev/">TBM Teardown — vista 3D explodida de uma tuneladora</a></b><br>
+<sub>🆕 · <a href="https://x.com/miles_mazy">@miles_mazy</a> · ♥ 63 · <a href="https://x.com/miles_mazy/status/2127747957340385589">▶ Vídeo</a></sub><br>
+<sub>Uma vista explodida interativa da tuneladora EPB-6280 que dá para girar e desmontar camada por camada, feita para o filho do autor depois de uma visita a um museu do metrô. Fable 5.2 + three.js.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://airsup.ai/lab/bridge-layer"><img src="../assets/gifs/415.gif" width="100%" alt="Bridge Layer — uma máquina lança-pontes que dá para desmontar"></a><br>
 <b><a href="https://airsup.ai/lab/bridge-layer">Bridge Layer — uma máquina lança-pontes que dá para desmontar</a></b><br>
 <sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 47 · <a href="https://x.com/konstantinsaifo/status/2126074879992570105">▶ Vídeo</a></sub><br>
 <sub>Um blindado lança-pontes que o Fable 5.2 projetou peça por peça, 4,370 peças no total. Desmonte, defina a largura do rio e veja a máquina lançar uma ponte de 26 m de uma margem à outra.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://fable-jerusalem.vercel.app/"><img src="../assets/gifs/138.gif" width="100%" alt="Jerusalem at Passover"></a><br>
 <b><a href="https://fable-jerusalem.vercel.app/">Jerusalem at Passover</a></b><br>
@@ -290,8 +298,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Uma Jerusalém 3D imersiva e historicamente fundamentada, feita com Blender. Passeie pelas ruas.</sub><br>
 <sub><a href="https://x.com/kplikethebird/status/2119900775727902732">📝 Prompt do criador (grátis)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/summer-festival/"><img src="../assets/gifs/309.gif" width="100%" alt="Summer Festival: uma cidade à beira-mar à noite"></a><br>
 <b><a href="https://starknightt.github.io/summer-festival/">Summer Festival: uma cidade à beira-mar à noite</a></b><br>
@@ -305,12 +311,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/CapyCola">@CapyCola</a> · ♥ 32 · <a href="https://x.com/CapyCola/status/2124797996458229877">▶ Vídeo</a></sub><br>
 <sub>Uma esquina de Vice City feita nos dias seguintes ao lançamento de GTA 6. Uma cena em pixels que você pode arrastar, girar e ver de qualquer ângulo, criada com Fable 5.2 e Ink Studio.</sub><br>
 <sub><a href="https://github.com/cola5939/pixel-dioramas">Código-fonte</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://tbm-teardown.pages.dev/"><img src="../assets/gifs/447.gif" width="100%" alt="TBM Teardown — vista 3D explodida de uma tuneladora"></a><br>
-<b><a href="https://tbm-teardown.pages.dev/">TBM Teardown — vista 3D explodida de uma tuneladora</a></b><br>
-<sub>🆕 · <a href="https://x.com/miles_mazy">@miles_mazy</a> · ♥ 32 · <a href="https://x.com/miles_mazy/status/2127747957340385589">▶ Vídeo</a></sub><br>
-<sub>Uma vista explodida interativa da tuneladora EPB-6280 que dá para girar e desmontar camada por camada, feita para o filho do autor depois de uma visita a um museu do metrô. Fable 5.2 + three.js.</sub>
 </td>
 </tr>
 <tr>

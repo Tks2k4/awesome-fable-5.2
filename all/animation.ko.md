@@ -44,7 +44,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mechanical-moon"><img src="../assets/gifs/336.gif" width="100%" alt="Mechanical Moon"></a><br>
 <b><a href="https://github.com/Leonxlnx/mechanical-moon">Mechanical Moon</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 357 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 358 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ 영상</a></sub><br>
 <sub>갈라진 달 안에 황금빛 태엽 거대 구조물이 들어 있는 45초 프로시저럴 Blender 영상. 전부 Python 스크립트로 만들고 EEVEE로 렌더링.</sub>
 </td>
 </tr>
@@ -87,7 +87,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/ink-dragon"><img src="../assets/gifs/335.gif" width="100%" alt="Ink Dragon: 먹물 한 방울이 용이 된다"></a><br>
 <b><a href="https://github.com/Leonxlnx/ink-dragon">Ink Dragon: 먹물 한 방울이 용이 된다</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 213 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 214 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ 영상</a></sub><br>
 <sub>검은 먹물 한 방울이 물에 떨어져 용으로 변하는 45초 Blender 영상. 먹물 시뮬레이션, 볼륨, 렌더까지 모두 Python 스크립트로 생성.</sub>
 </td>
 </tr>
@@ -122,7 +122,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/apekshik/blade-runner-2099-spinner"><img src="../assets/gifs/435.gif" width="100%" alt="Blade Runner 2099 스피너 이륙 장면"></a><br>
 <b><a href="https://github.com/apekshik/blade-runner-2099-spinner">Blade Runner 2099 스피너 이륙 장면</a></b><br>
-<sub>🆕 · <a href="https://x.com/apekshik">@apekshik</a> · ♥ 82 · <a href="https://x.com/apekshik/status/2126822608821977472">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/apekshik">@apekshik</a> · ♥ 83 · <a href="https://x.com/apekshik/status/2126822608821977472">▶ 영상</a></sub><br>
 <sub>Blade Runner 2099 이륙 장면의 모든 것을 MIT 라이선스로 공개했다. 차와 거리를 모델링하는 Blender Python, Houdini Pyro 제트와 연기, 렌더·합성 스크립트, 7겹의 사운드 믹스까지. Claude Code의 Fable로 작성했다.</sub>
 </td>
 <td width="33%" valign="top">

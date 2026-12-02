@@ -44,7 +44,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mechanical-moon"><img src="../assets/gifs/336.gif" width="100%" alt="Mechanical Moon"></a><br>
 <b><a href="https://github.com/Leonxlnx/mechanical-moon">Mechanical Moon</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 357 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 358 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ 動画</a></sub><br>
 <sub>割れた月の内部に金色のゼンマイ仕掛けの巨大構造物がある、45 秒のプロシージャル Blender 映像。すべて Python スクリプトで作り、EEVEE でレンダリング。</sub>
 </td>
 </tr>
@@ -87,7 +87,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/ink-dragon"><img src="../assets/gifs/335.gif" width="100%" alt="Ink Dragon：一滴の墨が龍になる"></a><br>
 <b><a href="https://github.com/Leonxlnx/ink-dragon">Ink Dragon：一滴の墨が龍になる</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 213 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 214 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ 動画</a></sub><br>
 <sub>黒い墨が一滴水に落ちて龍になる 45 秒の Blender 映像。墨のシミュレーション、ボリューム、レンダリングはすべて Python スクリプトから生成。</sub>
 </td>
 </tr>
@@ -122,7 +122,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/apekshik/blade-runner-2099-spinner"><img src="../assets/gifs/435.gif" width="100%" alt="Blade Runner 2099 スピナー離陸ショット"></a><br>
 <b><a href="https://github.com/apekshik/blade-runner-2099-spinner">Blade Runner 2099 スピナー離陸ショット</a></b><br>
-<sub>🆕 · <a href="https://x.com/apekshik">@apekshik</a> · ♥ 82 · <a href="https://x.com/apekshik/status/2126822608821977472">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/apekshik">@apekshik</a> · ♥ 83 · <a href="https://x.com/apekshik/status/2126822608821977472">▶ 動画</a></sub><br>
 <sub>Blade Runner 2099 の離陸ショットの裏側すべてを MIT ライセンスで公開。車と街をモデリングする Blender Python、Houdini Pyro のジェットと煙、レンダーとコンポジットのスクリプト、7 層のサウンドミックス。Claude Code 上の Fable で書かれた。</sub>
 </td>
 <td width="33%" valign="top">

@@ -44,7 +44,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mechanical-moon"><img src="../assets/gifs/336.gif" width="100%" alt="Mechanical Moon"></a><br>
 <b><a href="https://github.com/Leonxlnx/mechanical-moon">Mechanical Moon</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 357 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 358 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ Vidéo</a></sub><br>
 <sub>Un film Blender procédural de 45 secondes : une lune fendue qui renferme une mégastructure dorée d'horlogerie, construite entièrement avec des scripts Python et rendue dans EEVEE.</sub>
 </td>
 </tr>
@@ -87,7 +87,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/ink-dragon"><img src="../assets/gifs/335.gif" width="100%" alt="Ink Dragon : une goutte d'encre devient un dragon"></a><br>
 <b><a href="https://github.com/Leonxlnx/ink-dragon">Ink Dragon : une goutte d'encre devient un dragon</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 213 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 214 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ Vidéo</a></sub><br>
 <sub>Un film Blender de 45 secondes où une goutte d'encre noire tombe dans l'eau et se change en dragon. La simulation d'encre, les volumes et le rendu sont tous générés par des scripts Python.</sub>
 </td>
 </tr>
@@ -122,7 +122,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/apekshik/blade-runner-2099-spinner"><img src="../assets/gifs/435.gif" width="100%" alt="Plan du décollage du spinner de Blade Runner 2099"></a><br>
 <b><a href="https://github.com/apekshik/blade-runner-2099-spinner">Plan du décollage du spinner de Blade Runner 2099</a></b><br>
-<sub>🆕 · <a href="https://x.com/apekshik">@apekshik</a> · ♥ 82 · <a href="https://x.com/apekshik/status/2126822608821977472">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/apekshik">@apekshik</a> · ♥ 83 · <a href="https://x.com/apekshik/status/2126822608821977472">▶ Vidéo</a></sub><br>
 <sub>Tout ce qui se cache derrière un plan de décollage de Blade Runner 2099, publié en open source sous licence MIT : le Python Blender qui modélise la voiture et la rue, les jets et la fumée Houdini Pyro, les scripts de rendu et de compositing et un mixage sonore en sept couches. Écrit avec Fable dans Claude Code.</sub>
 </td>
 <td width="33%" valign="top">
