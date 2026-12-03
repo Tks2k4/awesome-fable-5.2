@@ -131,13 +131,13 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth — модульный синтезатор жёсткого нойза с визуалом в стиле пачинко"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — модульный синтезатор жёсткого нойза с визуалом в стиле пачинко</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 625 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Видео</a></sub><br>
 <sub>Модульный синтезатор harsh noise на пределе, с нарочито избыточным визуалом в стиле пачинко, вдохновлённый гипербарочной эстетикой. Полностью патчится, есть случайные пресеты и punch-in-эффекты. Сделан с Fable 5.2, Opus 5.5 и Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="../assets/gifs/281.gif" width="100%" alt="Утраченный курс поэзии Одена 1941 года, восстановленный"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">Утраченный курс поэзии Одена 1941 года, восстановленный</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 595 · <a href="https://x.com/emollick/status/2121641417483169934">Пост</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 594 · <a href="https://x.com/emollick/status/2121641417483169934">Пост</a></sub><br>
 <sub>Fable 5.2 восстановил курс У. Х. Одена, «самый сложный в гуманитарных науках», по малоизвестной книге из Internet Archive и разрозненным заметкам.</sub>
 </td>
 </tr>
@@ -195,7 +195,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/21kNbBUfWZ1pmQGQuYYNQW"><img src="../assets/gifs/443.gif" width="100%" alt="Tape Ambient Setup — эмбиент-инструмент на плёночных петлях"></a><br>
 <b><a href="https://claude.ai/artifact/21kNbBUfWZ1pmQGQuYYNQW">Tape Ambient Setup — эмбиент-инструмент на плёночных петлях</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 348 · <a href="https://x.com/parhelion318/status/2126537926393880831">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 349 · <a href="https://x.com/parhelion318/status/2126537926393880831">▶ Видео</a></sub><br>
 <sub>Плёночный эмбиент-сетап в браузере; теперь в нём есть игрушечные пианино с сёркит-бендингом, сломанные CD и кассеты, контактные микрофоны и многое другое. Сделано с Fable 5.2, Opus и ещё несколькими агентами.</sub>
 </td>
 <td width="33%" valign="top">
@@ -206,6 +206,13 @@
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://aureliengmz.github.io/glasslight/"><img src="../assets/gifs/456.gif" width="100%" alt="Glasslight — стакан воды в закатном солнце"></a><br>
+<b><a href="https://aureliengmz.github.io/glasslight/">Glasslight — стакан воды в закатном солнце</a></b><br>
+<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 230 · <a href="https://x.com/Aurelien_Gz/status/2128158126171881721">▶ Видео</a></sub><br>
+<sub>Эксперимент с преломлением в стекле в реальном времени: стакан воды в низких солнечных лучах, преломление и каустика считаются прямо в браузере. Автор снял свой стакан, Fable 5.2 воссоздал его почти один в один, а код выложен в открытый доступ.</sub><br>
+<sub><a href="https://github.com/Aureliengmz/glasslight">Исходный код</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://assetora.vercel.app"><img src="../assets/gifs/423.gif" width="100%" alt="Assetora — панель активов, сделанная за два дня"></a><br>
 <b><a href="https://assetora.vercel.app">Assetora — панель активов, сделанная за два дня</a></b><br>
@@ -219,27 +226,20 @@
 <sub>Учитесь складывать оригами в 3D с любого ракурса, с AR. Бесплатно, без регистрации, сделано за один день.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=origami-helper&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/5ki5nJzDaayYMNhxymZBNT"><img src="../assets/gifs/378.gif" width="100%" alt="Slow Plant Synth"></a><br>
 <b><a href="https://claude.ai/artifact/5ki5nJzDaayYMNhxymZBNT">Slow Plant Synth</a></b><br>
 <sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 209 · <a href="https://x.com/parhelion318/status/2123982460090503626">▶ Видео</a></sub><br>
 <sub>Виртуальное растение растёт в зависимости от вашего местоположения, времени и смоделированной погоды и днями издаёт собственные звуки. Сделано с Fable 5.2 и Opus 5.5.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://typed.page/"><img src="../assets/gifs/036.gif" width="100%" alt="Typed"></a><br>
 <b><a href="https://typed.page/">Typed</a></b><br>
 <sub><a href="https://x.com/clairevo">@clairevo</a> · ♥ 204 · <a href="https://x.com/clairevo/status/2119905651359142132">▶ Видео</a></sub><br>
 <sub>Полностью рабочая печатная машинка: печатайте или кликайте по клавишам, таймеры письма, корректор, автозамена.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=typed&ref=gh"><b>✨ Получить промпт</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://aureliengmz.github.io/glasslight/"><img src="../assets/gifs/456.gif" width="100%" alt="Glasslight — стакан воды в закатном солнце"></a><br>
-<b><a href="https://aureliengmz.github.io/glasslight/">Glasslight — стакан воды в закатном солнце</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 158 · <a href="https://x.com/Aurelien_Gz/status/2128158126171881721">▶ Видео</a></sub><br>
-<sub>Эксперимент с преломлением в стекле в реальном времени: стакан воды в низких солнечных лучах, преломление и каустика считаются прямо в браузере. Автор снял свой стакан, Fable 5.2 воссоздал его почти один в один, а код выложен в открытый доступ.</sub><br>
-<sub><a href="https://github.com/Aureliengmz/glasslight">Исходный код</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://clockendbader.github.io/fable-builds/heartbeat/"><img src="../assets/gifs/259.gif" width="100%" alt="One Heartbeat"></a><br>
@@ -253,7 +253,7 @@
 <td width="33%" valign="top">
 <a href="https://stormy.ai/hands"><img src="../assets/gifs/316.gif" width="100%" alt="Hands: как устроена рука робота"></a><br>
 <b><a href="https://stormy.ai/hands">Hands: как устроена рука робота</a></b><br>
-<sub><a href="https://x.com/Karmedge">@Karmedge</a> · ♥ 152 · <a href="https://x.com/Karmedge/status/2122394153497842080">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Karmedge">@Karmedge</a> · ♥ 153 · <a href="https://x.com/Karmedge/status/2122394153497842080">▶ Видео</a></sub><br>
 <sub>Интерактивное объяснение того, как работает рука человекоподобного робота, почему её трудно сделать и сколько она стоит. Сделано более чем за 1 миллиард токенов.</sub>
 </td>
 <td width="33%" valign="top">
@@ -350,12 +350,18 @@
 <td width="33%" valign="top">
 <a href="https://tetriss22.github.io/pc-build-lab/"><img src="../assets/gifs/147.gif" width="100%" alt="PC Build Lab"></a><br>
 <b><a href="https://tetriss22.github.io/pc-build-lab/">PC Build Lab</a></b><br>
-<sub><a href="https://x.com/Tetriss112">@Tetriss112</a> · ♥ 51 · <a href="https://x.com/Tetriss112/status/2120520587411935288">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Tetriss112">@Tetriss112</a> · ♥ 50 · <a href="https://x.com/Tetriss112/status/2120520587411935288">▶ Видео</a></sub><br>
 <sub>Соберите игровой ПК за 1 279 $ деталь за деталью в 3D, за 8 шагов — и намеренно угробьте его, прежде чем трогать настоящие детали.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=pc-build-lab&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://kevintngo.com/slow-light/"><img src="../assets/gifs/457.gif" width="100%" alt="Slow Light — бесконечный зум в стиле научно-фантастического аниме 90-х"></a><br>
+<b><a href="https://kevintngo.com/slow-light/">Slow Light — бесконечный зум в стиле научно-фантастического аниме 90-х</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 43 · <a href="https://x.com/kevin_t_ngo/status/2128245482740933048">Пост</a></sub><br>
+<sub>Космическая опера в двадцати рисунках, каждый спрятан внутри предыдущего: продолжайте приближать, чтобы история шла дальше, в стиле научно-фантастического аниме 90-х. Концепт-арты сделаны в fal, а Fable 5.2 перерисовал их на JavaScript.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://zkevinbai.com/apps/tesla-fsd"><img src="../assets/gifs/394.gif" width="100%" alt="How FSD Drives"></a><br>
 <b><a href="https://zkevinbai.com/apps/tesla-fsd">How FSD Drives</a></b><br>
@@ -367,12 +373,6 @@
 <b><a href="https://claude.ai/artifact/NVWaNUrJK5woiKXQsAQaPG">Audio-Reactive Dot Surface</a></b><br>
 <sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 31 · <a href="https://x.com/parhelion318/status/2123463622252994878">▶ Видео</a></sub><br>
 <sub>Поверхность из точек, которая движется в такт звуку. Сделана с Fable 5.2 и Opus 5.5, проверена GPT-6.2 Astra.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://kevintngo.com/slow-light/"><img src="../assets/gifs/457.gif" width="100%" alt="Slow Light — бесконечный зум в стиле научно-фантастического аниме 90-х"></a><br>
-<b><a href="https://kevintngo.com/slow-light/">Slow Light — бесконечный зум в стиле научно-фантастического аниме 90-х</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 29 · <a href="https://x.com/kevin_t_ngo/status/2128245482740933048">Пост</a></sub><br>
-<sub>Космическая опера в двадцати рисунках, каждый спрятан внутри предыдущего: продолжайте приближать, чтобы история шла дальше, в стиле научно-фантастического аниме 90-х. Концепт-арты сделаны в fal, а Fable 5.2 перерисовал их на JavaScript.</sub>
 </td>
 </tr>
 <tr>

@@ -131,13 +131,13 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth — un sintetizador modular de ruido áspero con estética pachinko"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — un sintetizador modular de ruido áspero con estética pachinko</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 625 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
 <sub>Un sintetizador modular de harsh noise llevado al extremo, con visuales exagerados al estilo pachinko e inspirado en la estética hiperbarroca. Totalmente parcheable, con presets aleatorizables y efectos punch-in. Hecho con Fable 5.2, Opus 5.5 y Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="../assets/gifs/281.gif" width="100%" alt="La clase de poesía perdida de Auden de 1941, reconstruida"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">La clase de poesía perdida de Auden de 1941, reconstruida</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 595 · <a href="https://x.com/emollick/status/2121641417483169934">Publicación</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 594 · <a href="https://x.com/emollick/status/2121641417483169934">Publicación</a></sub><br>
 <sub>Fable 5.2 reconstruyó la clase de W. H. Auden, "la más difícil de las humanidades", a partir de un libro poco conocido del Internet Archive y notas dispersas.</sub>
 </td>
 </tr>
@@ -195,7 +195,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/21kNbBUfWZ1pmQGQuYYNQW"><img src="../assets/gifs/443.gif" width="100%" alt="Tape Ambient Setup — un instrumento ambient de bucles de cinta"></a><br>
 <b><a href="https://claude.ai/artifact/21kNbBUfWZ1pmQGQuYYNQW">Tape Ambient Setup — un instrumento ambient de bucles de cinta</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 348 · <a href="https://x.com/parhelion318/status/2126537926393880831">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 349 · <a href="https://x.com/parhelion318/status/2126537926393880831">▶ Video</a></sub><br>
 <sub>Un setup de ambient con cintas en el navegador, ahora con pianos de juguete con circuit bending, CD y cintas rotos, micrófonos de contacto y más. Hecho con Fable 5.2, Opus y algunos otros agentes.</sub>
 </td>
 <td width="33%" valign="top">
@@ -206,6 +206,13 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://aureliengmz.github.io/glasslight/"><img src="../assets/gifs/456.gif" width="100%" alt="Glasslight — un vaso de agua al atardecer"></a><br>
+<b><a href="https://aureliengmz.github.io/glasslight/">Glasslight — un vaso de agua al atardecer</a></b><br>
+<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 230 · <a href="https://x.com/Aurelien_Gz/status/2128158126171881721">▶ Video</a></sub><br>
+<sub>Un experimento de refracción de vidrio en tiempo real: un vaso de agua bajo un sol bajo, con refracción y cáusticas calculadas en vivo en el navegador. El autor filmó su propio vaso, hizo que Fable 5.2 lo recreara casi 1:1 y lo publicó como código abierto.</sub><br>
+<sub><a href="https://github.com/Aureliengmz/glasslight">Código fuente</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://assetora.vercel.app"><img src="../assets/gifs/423.gif" width="100%" alt="Assetora — un panel de activos hecho en dos días"></a><br>
 <b><a href="https://assetora.vercel.app">Assetora — un panel de activos hecho en dos días</a></b><br>
@@ -219,27 +226,20 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Aprende pliegues de origami en 3D desde cualquier ángulo, con AR. Gratis, sin registro, hecho en un día.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/es/prompts/?w=origami-helper&ref=gh"><b>✨ Consigue el prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/5ki5nJzDaayYMNhxymZBNT"><img src="../assets/gifs/378.gif" width="100%" alt="Slow Plant Synth"></a><br>
 <b><a href="https://claude.ai/artifact/5ki5nJzDaayYMNhxymZBNT">Slow Plant Synth</a></b><br>
 <sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 209 · <a href="https://x.com/parhelion318/status/2123982460090503626">▶ Video</a></sub><br>
 <sub>Una planta simulada que crece según tu ubicación, la hora y un clima simulado, y que produce sus propios sonidos a lo largo de días. Hecho con Fable 5.2 y Opus 5.5.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://typed.page/"><img src="../assets/gifs/036.gif" width="100%" alt="Typed"></a><br>
 <b><a href="https://typed.page/">Typed</a></b><br>
 <sub><a href="https://x.com/clairevo">@clairevo</a> · ♥ 204 · <a href="https://x.com/clairevo/status/2119905651359142132">▶ Video</a></sub><br>
 <sub>Una máquina de escribir totalmente funcional: escribe o haz clic en las teclas, temporizadores de escritura, corrector líquido y autocorrección.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/es/prompts/?w=typed&ref=gh"><b>✨ Consigue el prompt</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://aureliengmz.github.io/glasslight/"><img src="../assets/gifs/456.gif" width="100%" alt="Glasslight — un vaso de agua al atardecer"></a><br>
-<b><a href="https://aureliengmz.github.io/glasslight/">Glasslight — un vaso de agua al atardecer</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 158 · <a href="https://x.com/Aurelien_Gz/status/2128158126171881721">▶ Video</a></sub><br>
-<sub>Un experimento de refracción de vidrio en tiempo real: un vaso de agua bajo un sol bajo, con refracción y cáusticas calculadas en vivo en el navegador. El autor filmó su propio vaso, hizo que Fable 5.2 lo recreara casi 1:1 y lo publicó como código abierto.</sub><br>
-<sub><a href="https://github.com/Aureliengmz/glasslight">Código fuente</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://clockendbader.github.io/fable-builds/heartbeat/"><img src="../assets/gifs/259.gif" width="100%" alt="One Heartbeat"></a><br>
@@ -253,7 +253,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://stormy.ai/hands"><img src="../assets/gifs/316.gif" width="100%" alt="Hands: cómo funciona la mano de un robot"></a><br>
 <b><a href="https://stormy.ai/hands">Hands: cómo funciona la mano de un robot</a></b><br>
-<sub><a href="https://x.com/Karmedge">@Karmedge</a> · ♥ 152 · <a href="https://x.com/Karmedge/status/2122394153497842080">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Karmedge">@Karmedge</a> · ♥ 153 · <a href="https://x.com/Karmedge/status/2122394153497842080">▶ Video</a></sub><br>
 <sub>Una explicación interactiva de cómo funciona la mano de un robot humanoide, por qué es difícil de construir y cuánto cuesta. Hecha con más de mil millones de tokens.</sub>
 </td>
 <td width="33%" valign="top">
@@ -350,12 +350,18 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://tetriss22.github.io/pc-build-lab/"><img src="../assets/gifs/147.gif" width="100%" alt="PC Build Lab"></a><br>
 <b><a href="https://tetriss22.github.io/pc-build-lab/">PC Build Lab</a></b><br>
-<sub><a href="https://x.com/Tetriss112">@Tetriss112</a> · ♥ 51 · <a href="https://x.com/Tetriss112/status/2120520587411935288">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Tetriss112">@Tetriss112</a> · ♥ 50 · <a href="https://x.com/Tetriss112/status/2120520587411935288">▶ Video</a></sub><br>
 <sub>Arma una PC gamer de $1,279 pieza por pieza en 3D, en 8 pasos, y destrúyela a propósito antes de tocar piezas reales.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/es/prompts/?w=pc-build-lab&ref=gh"><b>✨ Consigue el prompt</b></a></sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://kevintngo.com/slow-light/"><img src="../assets/gifs/457.gif" width="100%" alt="Slow Light — zoom infinito al estilo del anime de ciencia ficción de los 90"></a><br>
+<b><a href="https://kevintngo.com/slow-light/">Slow Light — zoom infinito al estilo del anime de ciencia ficción de los 90</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 43 · <a href="https://x.com/kevin_t_ngo/status/2128245482740933048">Publicación</a></sub><br>
+<sub>Una ópera espacial contada en veinte dibujos, cada uno escondido dentro del anterior: sigue haciendo zoom para avanzar la historia, con estética de anime de ciencia ficción de los 90. Las imágenes conceptuales se hicieron con fal y Fable 5.2 las redibujó en JavaScript.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://zkevinbai.com/apps/tesla-fsd"><img src="../assets/gifs/394.gif" width="100%" alt="How FSD Drives"></a><br>
 <b><a href="https://zkevinbai.com/apps/tesla-fsd">How FSD Drives</a></b><br>
@@ -367,12 +373,6 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <b><a href="https://claude.ai/artifact/NVWaNUrJK5woiKXQsAQaPG">Audio-Reactive Dot Surface</a></b><br>
 <sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 31 · <a href="https://x.com/parhelion318/status/2123463622252994878">▶ Video</a></sub><br>
 <sub>Una superficie hecha de puntos que se mueve con el sonido. Creada con Fable 5.2 y Opus 5.5, revisada por GPT-6.2 Astra.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://kevintngo.com/slow-light/"><img src="../assets/gifs/457.gif" width="100%" alt="Slow Light — zoom infinito al estilo del anime de ciencia ficción de los 90"></a><br>
-<b><a href="https://kevintngo.com/slow-light/">Slow Light — zoom infinito al estilo del anime de ciencia ficción de los 90</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 29 · <a href="https://x.com/kevin_t_ngo/status/2128245482740933048">Publicación</a></sub><br>
-<sub>Una ópera espacial contada en veinte dibujos, cada uno escondido dentro del anterior: sigue haciendo zoom para avanzar la historia, con estética de anime de ciencia ficción de los 90. Las imágenes conceptuales se hicieron con fal y Fable 5.2 las redibujó en JavaScript.</sub>
 </td>
 </tr>
 <tr>
