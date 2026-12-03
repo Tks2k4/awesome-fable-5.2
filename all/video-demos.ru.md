@@ -78,7 +78,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/cammakingminds/status/2126813929586471129"><img src="../assets/gifs/436.gif" width="100%" alt="Fable 5.2 пытается описать алгебраическую квантовую гравитацию без слов"></a><br>
 <b><a href="https://x.com/cammakingminds/status/2126813929586471129">Fable 5.2 пытается описать алгебраическую квантовую гравитацию без слов</a></b><br>
-<sub>🆕 · <a href="https://x.com/cammakingminds">@cammakingminds</a> · ♥ 5.1k · <a href="https://x.com/cammakingminds/status/2126813929586471129">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/cammakingminds">@cammakingminds</a> · ♥ 5.1k · <a href="https://x.com/cammakingminds/status/2126813929586471129">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -270,6 +270,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/453.gif" width="100%" alt="Улица из «Бегущего по лезвию», воссозданная в Unreal Engine 5.8 с Claude, с полным разбором"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Улица из «Бегущего по лезвию», воссозданная в Unreal Engine 5.8 с Claude, с полным разбором</a></b><br>
+<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 1.8k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Thaxnay/status/2123487166831734894"><img src="../assets/gifs/376.gif" width="100%" alt="«Рамаяна» в виде экшен-игры"></a><br>
 <b><a href="https://x.com/Thaxnay/status/2123487166831734894">«Рамаяна» в виде экшен-игры</a></b><br>
 <sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 1.8k · <a href="https://x.com/Thaxnay/status/2123487166831734894">▶ Видео</a></sub><br>
@@ -281,6 +287,8 @@
 <sub><a href="https://x.com/chrisjdimarco">@chrisjdimarco</a> · ♥ 1.7k · <a href="https://x.com/chrisjdimarco/status/2120752985949057215">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/_MaxBlade/status/2120109725740159390"><img src="../assets/gifs/093.gif" width="100%" alt="4 часа в Unreal Engine 5.9 через MCP"></a><br>
 <b><a href="https://x.com/_MaxBlade/status/2120109725740159390">4 часа в Unreal Engine 5.9 через MCP</a></b><br>
@@ -288,8 +296,6 @@
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=4-hours-in-unreal-engine-5-9-via&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/fe_yukichi/status/2122489950981779504"><img src="../assets/gifs/326.gif" width="100%" alt="Ленивый кролик, смоделированный в Blender"></a><br>
 <b><a href="https://x.com/fe_yukichi/status/2122489950981779504">Ленивый кролик, смоделированный в Blender</a></b><br>
@@ -303,6 +309,8 @@
 <sub>30 минут с несколькими субагентами Opus 5.5.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=fast-camera-3d-scene&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/JungleSilicon/status/2120452158961397975"><img src="../assets/gifs/213.gif" width="100%" alt="Gaussian splats в пиксель-арте"></a><br>
 <b><a href="https://x.com/JungleSilicon/status/2120452158961397975">Gaussian splats в пиксель-арте</a></b><br>
@@ -310,8 +318,6 @@
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=pixel-art-gaussian-splats&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ChrisGPT/status/2122866766590173419"><img src="../assets/gifs/346.gif" width="100%" alt="Подводная игра на выживание, сделанная за 4 дня"></a><br>
 <b><a href="https://x.com/ChrisGPT/status/2122866766590173419">Подводная игра на выживание, сделанная за 4 дня</a></b><br>
@@ -324,20 +330,14 @@
 <sub><a href="https://x.com/ryanvogel">@ryanvogel</a> · ♥ 1.5k · <a href="https://x.com/ryanvogel/status/2122000027543617844">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MrTacticalX/status/2119955647542542439"><img src="../assets/gifs/069.gif" width="100%" alt="Glass Pool (Fable vs Opus)"></a><br>
 <b><a href="https://x.com/MrTacticalX/status/2119955647542542439">Glass Pool (Fable vs Opus)</a></b><br>
 <sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 1.5k · <a href="https://x.com/MrTacticalX/status/2119955647542542439">▶ Видео</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=glass-pool-fable-vs-opus&ref=gh"><b>✨ Получить промпт</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/453.gif" width="100%" alt="Улица из «Бегущего по лезвию», воссозданная в Unreal Engine 5.8 с Claude, с полным разбором"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">Улица из «Бегущего по лезвию», воссозданная в Unreal Engine 5.8 с Claude, с полным разбором</a></b><br>
-<sub>🆕 · <a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 1.5k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Видео</a></sub><br>
-
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2120382619082727604"><img src="../assets/gifs/238.gif" width="100%" alt="Жизнь Т-клетки, 8-минутный фильм"></a><br>
@@ -384,11 +384,19 @@
 <sub><a href="https://x.com/xikhar/status/2119966147328299284">📝 Промпт автора (бесплатно)</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/tobiadonadon_/status/2127825058920108225"><img src="../assets/gifs/455.gif" width="100%" alt="Три дизайна интерфейса приложения за час с Fable 5.2 + MCP"></a><br>
+<b><a href="https://x.com/tobiadonadon_/status/2127825058920108225">Три дизайна интерфейса приложения за час с Fable 5.2 + MCP</a></b><br>
+<sub>🆕 · <a href="https://x.com/tobiadonadon_">@tobiadonadon_</a> · ♥ 1.2k · <a href="https://x.com/tobiadonadon_/status/2127825058920108225">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Stefan_3D_AI/status/2125493150517268588"><img src="../assets/gifs/408.gif" width="100%" alt="ИИ-скульптинг: 32 139 настоящих мазков кистью в Blender"></a><br>
 <b><a href="https://x.com/Stefan_3D_AI/status/2125493150517268588">ИИ-скульптинг: 32 139 настоящих мазков кистью в Blender</a></b><br>
 <sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 1.2k · <a href="https://x.com/Stefan_3D_AI/status/2125493150517268588">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/KHvostikk/status/2119939061049889130"><img src="../assets/gifs/215.gif" width="100%" alt="Видео в 3D-анимацию"></a><br>
 <b><a href="https://x.com/KHvostikk/status/2119939061049889130">Видео в 3D-анимацию</a></b><br>
@@ -396,8 +404,6 @@
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=video-to-3d-animation&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hectorVFX/status/2125250192773390610"><img src="../assets/gifs/405.gif" width="100%" alt="Горящий дом в Blender и Unreal Engine, созданный голосовыми указаниями в телефон"></a><br>
 <b><a href="https://x.com/hectorVFX/status/2125250192773390610">Горящий дом в Blender и Unreal Engine, созданный голосовыми указаниями в телефон</a></b><br>
@@ -410,14 +416,14 @@
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.2k · <a href="https://x.com/chetaslua/status/2119870650722763052">▶ Видео</a></sub><br>
 <sub>Демо Anthropic с 1 000+ скоординированных агентов.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pl4tinumeffects/status/2123074786415001972"><img src="../assets/gifs/353.gif" width="100%" alt="Механика телефона из GTA VI, воссозданная в Roblox"></a><br>
 <b><a href="https://x.com/pl4tinumeffects/status/2123074786415001972">Механика телефона из GTA VI, воссозданная в Roblox</a></b><br>
 <sub><a href="https://x.com/pl4tinumeffects">@pl4tinumeffects</a> · ♥ 1.2k · <a href="https://x.com/pl4tinumeffects/status/2123074786415001972">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/vib3coded/status/2119876781700505627"><img src="../assets/gifs/068.gif" width="100%" alt="Затягивающий ползунок громкости"></a><br>
 <b><a href="https://x.com/vib3coded/status/2119876781700505627">Затягивающий ползунок громкости</a></b><br>
@@ -429,12 +435,6 @@
 <a href="https://x.com/MengTo/status/2121896633848017145"><img src="../assets/gifs/294.gif" width="100%" alt="Браузерная игра в духе Dark Souls"></a><br>
 <b><a href="https://x.com/MengTo/status/2121896633848017145">Браузерная игра в духе Dark Souls</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.1k · <a href="https://x.com/MengTo/status/2121896633848017145">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/tobiadonadon_/status/2127825058920108225"><img src="../assets/gifs/455.gif" width="100%" alt="Три дизайна интерфейса приложения за час с Fable 5.2 + MCP"></a><br>
-<b><a href="https://x.com/tobiadonadon_/status/2127825058920108225">Три дизайна интерфейса приложения за час с Fable 5.2 + MCP</a></b><br>
-<sub>🆕 · <a href="https://x.com/tobiadonadon_">@tobiadonadon_</a> · ♥ 1.1k · <a href="https://x.com/tobiadonadon_/status/2127825058920108225">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -449,21 +449,21 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/448.gif" width="100%" alt="Комедийное аниме с тремя персонажами про урезанный бюджет анимации, без ИИ для генерации видео"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2127657602318270867">Комедийное аниме с тремя персонажами про урезанный бюджет анимации, без ИИ для генерации видео</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 966 · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 1.0k · <a href="https://x.com/nakazakifam/status/2127657602318270867">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/jakemor/status/2122551786045059205"><img src="../assets/gifs/327.gif" width="100%" alt="Function — клавиатура, созданная за 229 сборок в цикле"></a><br>
-<b><a href="https://x.com/jakemor/status/2122551786045059205">Function — клавиатура, созданная за 229 сборок в цикле</a></b><br>
-<sub><a href="https://x.com/jakemor">@jakemor</a> · ♥ 946 · <a href="https://x.com/jakemor/status/2122551786045059205">▶ Видео</a></sub><br>
+<a href="https://x.com/AstrablueAI/status/2121635642836918385"><img src="../assets/gifs/292.gif" width="100%" alt="FABLE-OUS — клип, сделанный с одного раза"></a><br>
+<b><a href="https://x.com/AstrablueAI/status/2121635642836918385">FABLE-OUS — клип, сделанный с одного раза</a></b><br>
+<sub><a href="https://x.com/AstrablueAI">@AstrablueAI</a> · ♥ 954 · <a href="https://x.com/AstrablueAI/status/2121635642836918385">▶ Видео</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/AstrablueAI/status/2121635642836918385"><img src="../assets/gifs/292.gif" width="100%" alt="FABLE-OUS — клип, сделанный с одного раза"></a><br>
-<b><a href="https://x.com/AstrablueAI/status/2121635642836918385">FABLE-OUS — клип, сделанный с одного раза</a></b><br>
-<sub><a href="https://x.com/AstrablueAI">@AstrablueAI</a> · ♥ 945 · <a href="https://x.com/AstrablueAI/status/2121635642836918385">▶ Видео</a></sub><br>
+<a href="https://x.com/jakemor/status/2122551786045059205"><img src="../assets/gifs/327.gif" width="100%" alt="Function — клавиатура, созданная за 229 сборок в цикле"></a><br>
+<b><a href="https://x.com/jakemor/status/2122551786045059205">Function — клавиатура, созданная за 229 сборок в цикле</a></b><br>
+<sub><a href="https://x.com/jakemor">@jakemor</a> · ♥ 946 · <a href="https://x.com/jakemor/status/2122551786045059205">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -506,7 +506,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ofilipeflores/status/2126690881130610888"><img src="../assets/gifs/437.gif" width="100%" alt="Рио-де-Жанейро из бумаги, целиком в коде на Fable 5.2 и three.js"></a><br>
 <b><a href="https://x.com/ofilipeflores/status/2126690881130610888">Рио-де-Жанейро из бумаги, целиком в коде на Fable 5.2 и three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/ofilipeflores">@ofilipeflores</a> · ♥ 855 · <a href="https://x.com/ofilipeflores/status/2126690881130610888">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/ofilipeflores">@ofilipeflores</a> · ♥ 854 · <a href="https://x.com/ofilipeflores/status/2126690881130610888">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -519,7 +519,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/fabianstelzer/status/2125461266999476224"><img src="../assets/gifs/409.gif" width="100%" alt="«Tuesday»: короткометражка о сингулярности в стиле MS Paint"></a><br>
 <b><a href="https://x.com/fabianstelzer/status/2125461266999476224">«Tuesday»: короткометражка о сингулярности в стиле MS Paint</a></b><br>
-<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 810 · <a href="https://x.com/fabianstelzer/status/2125461266999476224">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 808 · <a href="https://x.com/fabianstelzer/status/2125461266999476224">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -534,7 +534,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Dstudio_ai/status/2121168620760019389"><img src="../assets/gifs/270.gif" width="100%" alt="Создание VRM-аватара — текстуры глаз, jiggle-части и правки шеи, не открывая Blender"></a><br>
 <b><a href="https://x.com/Dstudio_ai/status/2121168620760019389">Создание VRM-аватара — текстуры глаз, jiggle-части и правки шеи, не открывая Blender</a></b><br>
-<sub><a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 789 · <a href="https://x.com/Dstudio_ai/status/2121168620760019389">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 788 · <a href="https://x.com/Dstudio_ai/status/2121168620760019389">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -586,7 +586,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/adamdotnew/status/2120071630139621540"><img src="../assets/gifs/157.gif" width="100%" alt="Тамагочи: печатная плата, корпус и рендер"></a><br>
 <b><a href="https://x.com/adamdotnew/status/2120071630139621540">Тамагочи: печатная плата, корпус и рендер</a></b><br>
-<sub><a href="https://x.com/adamdotnew">@adamdotnew</a> · ♥ 706 · <a href="https://x.com/adamdotnew/status/2120071630139621540">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/adamdotnew">@adamdotnew</a> · ♥ 707 · <a href="https://x.com/adamdotnew/status/2120071630139621540">▶ Видео</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=a-tamagotchi-pcb-enclosure-and-render&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
@@ -669,7 +669,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/mxvdl/status/2120809570344050705"><img src="../assets/gifs/245.gif" width="100%" alt="Разбор шейдера мазков кисти на Three.js"></a><br>
 <b><a href="https://x.com/mxvdl/status/2120809570344050705">Разбор шейдера мазков кисти на Three.js</a></b><br>
-<sub><a href="https://x.com/mxvdl">@mxvdl</a> · ♥ 607 · <a href="https://x.com/mxvdl/status/2120809570344050705">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/mxvdl">@mxvdl</a> · ♥ 606 · <a href="https://x.com/mxvdl/status/2120809570344050705">▶ Видео</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=three-js-brush-stroke-shader-breakdown&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
@@ -685,7 +685,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/MrTacticalX/status/2120342453807157720"><img src="../assets/gifs/161.gif" width="100%" alt="Механическая клавиатура в Blender, вместе с печатью"></a><br>
 <b><a href="https://x.com/MrTacticalX/status/2120342453807157720">Механическая клавиатура в Blender, вместе с печатью</a></b><br>
-<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 563 · <a href="https://x.com/MrTacticalX/status/2120342453807157720">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 564 · <a href="https://x.com/MrTacticalX/status/2120342453807157720">▶ Видео</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=a-mechanical-keyboard-in-blender-typing-included&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
@@ -800,7 +800,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/438.gif" width="100%" alt="Аниме-репортёр, вмонтированный в настоящий влог с прогулки, без ИИ-генерации видео"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">Аниме-репортёр, вмонтированный в настоящий влог с прогулки, без ИИ-генерации видео</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 459 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 461 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -818,15 +818,15 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Vtuber7144/status/2121739961938428167"><img src="../assets/gifs/305.gif" width="100%" alt="Как превратить шумные референсы в чистый cel-shading"></a><br>
-<b><a href="https://x.com/Vtuber7144/status/2121739961938428167">Как превратить шумные референсы в чистый cel-shading</a></b><br>
-<sub><a href="https://x.com/Vtuber7144">@Vtuber7144</a> · ♥ 449 · <a href="https://x.com/Vtuber7144/status/2121739961938428167">▶ Видео</a></sub><br>
+<a href="https://x.com/gclue_akira/status/2124072507074646146"><img src="../assets/gifs/385.gif" width="100%" alt="Fable 5.2 переписывает веса модели вождения, чтобы она могла ездить и по левой стороне"></a><br>
+<b><a href="https://x.com/gclue_akira/status/2124072507074646146">Fable 5.2 переписывает веса модели вождения, чтобы она могла ездить и по левой стороне</a></b><br>
+<sub><a href="https://x.com/gclue_akira">@gclue_akira</a> · ♥ 450 · <a href="https://x.com/gclue_akira/status/2124072507074646146">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/gclue_akira/status/2124072507074646146"><img src="../assets/gifs/385.gif" width="100%" alt="Fable 5.2 переписывает веса модели вождения, чтобы она могла ездить и по левой стороне"></a><br>
-<b><a href="https://x.com/gclue_akira/status/2124072507074646146">Fable 5.2 переписывает веса модели вождения, чтобы она могла ездить и по левой стороне</a></b><br>
-<sub><a href="https://x.com/gclue_akira">@gclue_akira</a> · ♥ 449 · <a href="https://x.com/gclue_akira/status/2124072507074646146">▶ Видео</a></sub><br>
+<a href="https://x.com/Vtuber7144/status/2121739961938428167"><img src="../assets/gifs/305.gif" width="100%" alt="Как превратить шумные референсы в чистый cel-shading"></a><br>
+<b><a href="https://x.com/Vtuber7144/status/2121739961938428167">Как превратить шумные референсы в чистый cel-shading</a></b><br>
+<sub><a href="https://x.com/Vtuber7144">@Vtuber7144</a> · ♥ 449 · <a href="https://x.com/Vtuber7144/status/2121739961938428167">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -1119,7 +1119,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/charliejhills/status/2120105823737397644"><img src="../assets/gifs/107.gif" width="100%" alt="Робот с кубиком Рубика (Fable vs Opus)"></a><br>
 <b><a href="https://x.com/charliejhills/status/2120105823737397644">Робот с кубиком Рубика (Fable vs Opus)</a></b><br>
-<sub><a href="https://x.com/charliejhills">@charliejhills</a> · ♥ 100 · <a href="https://x.com/charliejhills/status/2120105823737397644">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/charliejhills">@charliejhills</a> · ♥ 97 · <a href="https://x.com/charliejhills/status/2120105823737397644">▶ Видео</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=rubik-s-cube-robot-fable-vs-opus&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>

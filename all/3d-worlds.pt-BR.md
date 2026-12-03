@@ -36,25 +36,25 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Transforma qualquer esquina em uma cidadezinha desenhada à mão que você pode girar e explorar, medida pelo OpenStreetMap, com o clima e as estações do lugar. Feito com Fable 5.2 e GPT-6.2 Astra.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="../assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
-<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
-<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ Vídeo</a></sub><br>
-<sub>Babilônia reconstruída a partir de documentos históricos e plantas que ele mesmo encontrou, em 8 horas de execução. Passeie livremente.</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://indiranagar-live.vercel.app"><img src="../assets/gifs/024.gif" width="100%" alt="1 km² de Indiranagar"></a><br>
 <b><a href="https://indiranagar-live.vercel.app">1 km² de Indiranagar</a></b><br>
 <sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ Vídeo</a></sub><br>
 <sub>Uma fatia 3D ao vivo de Bengaluru, a partir de dados de mapa e um prompt.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="../assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
+<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
+<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ Vídeo</a></sub><br>
+<sub>Babilônia reconstruída a partir de documentos históricos e plantas que ele mesmo encontrou, em 8 horas de execução. Passeie livremente.</sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="../assets/gifs/136.gif" width="100%" alt="Rome, AD 320"></a><br>
 <b><a href="https://fable-rome.surge.sh/">Rome, AD 320</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 974 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 976 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ Vídeo</a></sub><br>
 <sub>Um prompt, Fable 5.2 (Max) rodando a noite toda, US$ 2.618.</sub><br>
 <sub><a href="https://x.com/petergostev/status/2120167560700383572">📝 Prompt do criador (grátis)</a></sub>
 </td>
@@ -76,7 +76,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="../assets/gifs/422.gif" width="100%" alt="Exponential — uma nave espacial em primeira pessoa no navegador"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — uma nave espacial em primeira pessoa no navegador</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 806 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 807 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Vídeo</a></sub><br>
 <sub>Uma experiência de nave espacial em 3D e primeira pessoa cuja base foi criada pelo Fable 5.2 e que neon continuou aprimorando. Feita com WebGPU, iluminação baseada em física e acústica espacial, permite explorar uma nave fotorrealista completa de dentro para fora.</sub>
 </td>
 <td width="33%" valign="top">
@@ -88,7 +88,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/the-blue-hour"><img src="../assets/gifs/387.gif" width="100%" alt="The Blue Hour — uma cidade art déco à noite"></a><br>
 <b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour — uma cidade art déco à noite</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 663 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 662 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Vídeo</a></sub><br>
 <sub>Uma cena 3D no estilo art déco da série animada do Batman, toda desenhada em código. Código aberto.</sub>
 </td>
 </tr>
@@ -139,17 +139,17 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://nkondo-ft.github.io/light-and-debris/"><img src="../assets/gifs/412.gif" width="100%" alt="Light & Debris — afaste mais de 100.000 fragmentos com a luz"></a><br>
-<b><a href="https://nkondo-ft.github.io/light-and-debris/">Light & Debris — afaste mais de 100.000 fragmentos com a luz</a></b><br>
-<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 233 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ Vídeo</a></sub><br>
-<sub>Mova uma luz por mais de 100.000 fragmentos e veja como eles se espalham. A posição, a velocidade e a rotação de cada fragmento são calculadas na GPU com compute shaders do WebGPU, então a física fica leve o bastante para uma página web.</sub><br>
-<sub><a href="https://github.com/nkondo-ft/light-and-debris">Código-fonte</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — um mundo surfável dentro de um cilindro de O'Neill"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — um mundo surfável dentro de um cilindro de O'Neill</a></b><br>
-<sub>🆕 · <a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 233 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 238 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Vídeo</a></sub><br>
 <sub>Explore deserto, neve e campos no interior de um cilindro de O'Neill, de prancha ou de jetpack. three.js + WebGPU, feito com Claude Fable 5.2 em poucos dias.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://nkondo-ft.github.io/light-and-debris/"><img src="../assets/gifs/412.gif" width="100%" alt="Light & Debris — afaste mais de 100.000 fragmentos com a luz"></a><br>
+<b><a href="https://nkondo-ft.github.io/light-and-debris/">Light & Debris — afaste mais de 100.000 fragmentos com a luz</a></b><br>
+<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 234 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ Vídeo</a></sub><br>
+<sub>Mova uma luz por mais de 100.000 fragmentos e veja como eles se espalham. A posição, a velocidade e a rotação de cada fragmento são calculadas na GPU com compute shaders do WebGPU, então a física fica leve o bastante para uma página web.</sub><br>
+<sub><a href="https://github.com/nkondo-ft/light-and-debris">Código-fonte</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://butterfly.kyzo.io"><img src="../assets/gifs/314.gif" width="100%" alt="Hidden Layers: uma borboleta-de-vidro numa estufa"></a><br>
@@ -221,7 +221,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/HCzUsvWqERjQcgJjRuUUFo"><img src="../assets/gifs/386.gif" width="100%" alt="Rain-Soaked Noodle Stall — um diorama em pixels"></a><br>
 <b><a href="https://claude.ai/artifact/HCzUsvWqERjQcgJjRuUUFo">Rain-Soaked Noodle Stall — um diorama em pixels</a></b><br>
-<sub><a href="https://x.com/CapyCola">@CapyCola</a> · ♥ 136 · <a href="https://x.com/CapyCola/status/2124115057101664380">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/CapyCola">@CapyCola</a> · ♥ 137 · <a href="https://x.com/CapyCola/status/2124115057101664380">▶ Vídeo</a></sub><br>
 <sub>Uma barraca de macarrão na chuva, lanternas balançando, uma panela de sopa que ninguém está olhando e um gato que ainda não foi embora. Uma cena em pixels que você arrasta e gira para ver de qualquer ângulo, feita com Fable 5.2 e Ink Studio.</sub><br>
 <sub><a href="https://github.com/cola5939/pixel-dioramas">Código-fonte</a></sub>
 </td>
@@ -272,16 +272,16 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://tbm-teardown.pages.dev/"><img src="../assets/gifs/447.gif" width="100%" alt="TBM Teardown — vista 3D explodida de uma tuneladora"></a><br>
+<b><a href="https://tbm-teardown.pages.dev/">TBM Teardown — vista 3D explodida de uma tuneladora</a></b><br>
+<sub>🆕 · <a href="https://x.com/miles_mazy">@miles_mazy</a> · ♥ 66 · <a href="https://x.com/miles_mazy/status/2127747957340385589">▶ Vídeo</a></sub><br>
+<sub>Uma vista explodida interativa da tuneladora EPB-6280 que dá para girar e desmontar camada por camada, feita para o filho do autor depois de uma visita a um museu do metrô. Fable 5.2 + three.js.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://windblown.vercel.app"><img src="../assets/gifs/396.gif" width="100%" alt="Windblown: leve uma garota por oito mundos"></a><br>
 <b><a href="https://windblown.vercel.app">Windblown: leve uma garota por oito mundos</a></b><br>
 <sub><a href="https://x.com/nan_in_space">@nan_in_space</a> · ♥ 65 · <a href="https://x.com/nan_in_space/status/2120212714484330999">▶ Vídeo</a></sub><br>
 <sub>Uma obra interativa para a web. Atravesse um portal para cada novo mundo com um mergulho, um salto ou uma estrela. A garota e os cenários são Gaussian splats, cada um gerado a partir de uma única imagem.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://tbm-teardown.pages.dev/"><img src="../assets/gifs/447.gif" width="100%" alt="TBM Teardown — vista 3D explodida de uma tuneladora"></a><br>
-<b><a href="https://tbm-teardown.pages.dev/">TBM Teardown — vista 3D explodida de uma tuneladora</a></b><br>
-<sub>🆕 · <a href="https://x.com/miles_mazy">@miles_mazy</a> · ♥ 63 · <a href="https://x.com/miles_mazy/status/2127747957340385589">▶ Vídeo</a></sub><br>
-<sub>Uma vista explodida interativa da tuneladora EPB-6280 que dá para girar e desmontar camada por camada, feita para o filho do autor depois de uma visita a um museu do metrô. Fable 5.2 + three.js.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/bridge-layer"><img src="../assets/gifs/415.gif" width="100%" alt="Bridge Layer — uma máquina lança-pontes que dá para desmontar"></a><br>
@@ -378,7 +378,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://gordensun.github.io/dafeiyu-live3d/"><img src="../assets/gifs/431.gif" width="100%" alt="Dafeiyu Live3D — um personagem submarino interativo"></a><br>
 <b><a href="https://gordensun.github.io/dafeiyu-live3d/">Dafeiyu Live3D — um personagem submarino interativo</a></b><br>
-<sub>🆕 · <a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 14 · <a href="https://x.com/Gorden_Sun/status/2126543937213284609">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · ♥ 14 · <a href="https://x.com/Gorden_Sun/status/2126543937213284609">▶ Vídeo</a></sub><br>
 <sub>Um personagem 3D interativo cujos olhos seguem o cursor, com física de ossos com mola, carinho na cabeça, alimentação e troca de roupas. O modelo veio do Tripo 3D via MCP e o Fable fez o resto.</sub><br>
 <sub><a href="https://github.com/GordenSun/dafeiyu-live3d">Código-fonte</a></sub>
 </td>
